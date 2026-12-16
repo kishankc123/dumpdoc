@@ -1,0 +1,67 @@
+﻿Work Item Type,Title 1,Title 2,Description,Acceptance Criteria,Tags,Story Points,Original Estimate
+User Story,Homepage,,"<p>As a visitor, I want a homepage that explains the Workbench and takes me to the workspace, so that I know what it does and can start working.</p>","<ol><li>The hero shows how the Workbench gathers, checks and creates, with a button that opens the workspace.</li><li>The sections below cover widgets, checked numbers, the chat, report pages and downloads.</li><li>Signed-out users who open a protected page are sent to the homepage.</li><li>Ocean, Forest and Plum themes each have a light and a dark mode, remembered after a refresh.</li><li>The Components library button opens the correct page.</li></ol>",Frontend; Homepage,13,
+Task,,"Create the Next.js, Tailwind and shadcn project","<p>Set up the project, its build settings and the shared UI components.</p>",,Frontend; Foundation,,3
+Task,,"Add design tokens, fonts and brand assets","<p>Define the shared colours, type and spacing, and add the brand files.</p>",,Frontend; Foundation,,1
+Task,,"Build the app bar, navigation and footer","<p>Add the page frame with navigation and the disclaimer, and connect the routes to it.</p>",,Frontend; Foundation,,2
+Task,,Move the routes to /home and /workspace,"<p>Serve the landing page at /home and the editor at /workspace, with redirects from the old addresses.</p>",,Frontend; Foundation,,1
+Task,,Build the first landing page and hero,<p>Create the landing page sections and the first hero.</p>,,Frontend; Landing; UX,,3
+Task,,Explore hero designs in 2D and 3D,"<p>Build and compare 3D product scenes, a data globe and several mockup rounds to choose a direction.</p>",,Frontend; Landing; UX,,5
+Task,,Build the chosen hero,"<p>Build the selected design, with text on the left and the Workbench tower and changing product cards on the right.</p>",,Frontend; Landing; UX,,3
+Task,,Simplify the landing page and apply real brand names,"<p>Play the animation once, remove the step-by-step section, and use the World Bank logo and real organisation names.</p>",,Frontend; Landing; UX,,1
+Task,,Extend the homepage and simplify the hero,"<p>Add screens on widgets, checked numbers, the chat, report pages and downloads, and remove the globe, data source and label from the hero.</p>",,Frontend; Landing; UX,,3
+Task,,Add the sign-in button and page guards,"<p>Build the mock sign-in, the sign-out action and the guard on workspace pages.</p>",,Frontend; Security,,1
+Task,,Add colour themes and dark mode,"<p>Build the three themes, the dark mode and the theme menu on every page.</p>",,Frontend; UX; Accessibility,,3
+Task,,"Refine navigation, typography and cards","<p>Try sidebar and top bar layouts and several fonts, then apply the chosen top bar, Geist and slimmer cards.</p>",,Frontend; UX; Accessibility,,3
+Task,,Make chart colours accessible in every theme,<p>Adjust the chart palettes for all themes.</p>,,Frontend; UX; Accessibility,,1
+Task,,Rename the product and the source folder,"<p>Change the name from Atlas Studio, and rename the code folder with every import.</p>",,Frontend; UX; Accessibility,,1
+Task,,Build the four-step Get started journey,"<p>Add the steps for role, country, lens and view, with suggested filters.</p>",,Frontend; Journey; Prototype,,4
+Task,,Write the front end README and design spec,"<p>Document setup, project structure, editor behaviour and design decisions.</p>",,Frontend; Testing; Documentation,,2
+Task,,Add a Windows setup script,"<p>Check Node, npm, proxy, network and antivirus, and log the likely cause of a stalled install.</p>",,Frontend; Testing; Documentation,,1
+Task,,Identify the Components library button issue,<p>Found that selecting the Components library button did not render the correct page.</p>,,Component Library; EDF; Frontend,,
+Task,,Assign the button fix to the offshore team member,<p>Hand the issue to the offshore team member in EDF.</p>,,Component Library; EDF; Frontend,,
+Task,,Fix the Components library button,<p>Correct the button so that it renders the Components library page when selected.</p>,,Component Library; EDF; Frontend,,
+User Story,Chat Page,,"<p>As a report author, I want to ask for data in a chat and add the answers to a report, so that I can build one by asking questions.</p>","<ol><li>The chat answers with text and data widgets from the API.</li><li>Chats are saved and can be reopened from the sidebar, and New chat starts an empty one.</li><li>Add to report puts a widget into a report, then changes to View report.</li><li>When the open report is finalised, Add to report starts a new report instead of failing.</li><li>The message box stays in the middle until the first answer, then moves to the bottom.</li></ol>",Frontend; Chat Page,8,
+Task,,Build the full-screen chat,"<p>Create the chat page with the conversation, chat list and workspace panel, using sample replies first.</p>",,Frontend; Chat; API,,4
+Task,,Connect chats and documents to the API,"<p>Load, save and stream chats through the API, and add the document and request services.</p>",,Frontend; Chat; API,,4
+Task,,Improve the chat list and new chat behaviour,"<p>Add row menus and undo, fix New chat, and keep the sidebar open between chats.</p>",,Frontend; Chat; API,,2
+Task,,Redesign the chat page,"<p>Build the chosen layout with a headline, message box and starting points.</p>",,Frontend; Chat; API,,3
+Task,,Fix Add to report when the open report is finalised,"<p>Start a new draft instead of sending the widget to a finalised report, and cover it with live test L12.</p>",,Frontend; Chat; API,,1
+Task,,Add the data line background to the chat,"<p>Draw fine lines of real World Bank data behind the chat, with lights that run faster while an answer is prepared.</p>",,Frontend; Chat; UX,,2
+Task,,Plan the AI model for the chat,<p>Write how a model would read requests and word replies while figures still come from Data360. The model itself is not built.</p>,,Frontend; Testing; Documentation,,1
+User Story,Editor Page,,"<p>As a report author, I want to create, edit, check and download a report in one editor, so that I can produce a trusted report without other tools.</p>","<ol><li>An author can create a report through guided steps or start with a freeform canvas.</li><li>Pages can be added, reordered, deleted and set to vertical or horizontal.</li><li>Widgets can be added, moved, resized and edited in place without covering each other.</li><li>In live mode, widgets use only data from the API and never show sample data.</li><li>Each verified number opens a panel showing its source.</li><li>A report can be finalised as a numbered version.</li><li>A finalised report can be downloaded as PDF, Word, PowerPoint or HTML.</li></ol>",Frontend; Editor Page,21,
+Task,,"Build the editor, canvas and widget framework","<p>Create the report editor, its canvas and the frame that every widget sits in.</p>",,Frontend; Editor,,5
+Task,,Add the new report form and clarifying questions,"<p>Collect the request, then ask clarifying questions before the canvas is filled.</p>",,Frontend; Editor,,3
+Task,,Redesign the editor layout,"<p>Add the header, the Outline and Add tabs, the floating dock and the properties panel.</p>",,Frontend; Editor,,3
+Task,,"Add page selection, ordering and orientation","<p>Select, add, delete and drag pages, and switch between vertical and horizontal.</p>",,Frontend; Editor,,3
+Task,,Add the Generate drawer,"<p>Move generation, its progress, failures and finalising into a drawer above the dock.</p>",,Frontend; Editor,,2
+Task,,Show real widgets in template and layout previews,"<p>Replace the blurred previews with small pages that show real charts, tables and figures.</p>",,Frontend; Editor; UX,,2
+Task,,Add free placement and resizing,"<p>Drag widgets between pages with snapping, and resize them by edge, corner or exact size.</p>",,Frontend; Editor; Widgets,,4
+Task,,Move other widgets aside on resize,"<p>Push neighbours out of the way live, and add new widgets to the selected page when it has room.</p>",,Frontend; Editor; Widgets,,3
+Task,,Redesign widget cards and add an actions menu,"<p>Create the card style and a menu to expand, resize, change visual, view evidence, hide and delete.</p>",,Frontend; Editor; Widgets,,3
+Task,,Add in-place text editing and a format bar,"<p>Edit the parts of a widget in place, with a format bar for the selected text.</p>",,Frontend; Editor; Widgets,,4
+Task,,Build the country map widget,<p>Draw real country shapes with region and world views and a readout on hover or focus.</p>,,Frontend; Widgets; Data visualisation,,3
+Task,,Build the rich text widget,"<p>Add text sections with type, font, size, alignment and colour settings.</p>",,Frontend; Widgets; Data visualisation,,3
+Task,,"Add line, stat, table and stats card widgets",<p>Build the remaining data widgets in one shared style.</p>,,Frontend; Widgets; Data visualisation,,3
+Task,,Add the image widget and fit text to widgets,"<p>Add picture upload with a text alternative, and keep text inside its widget.</p>",,Frontend; Widgets; Data visualisation,,2
+Task,,Fill the eleven designs with live API data,"<p>Map API content to the designs, and fix overlap and oversized axis labels.</p>",,Frontend; Widgets; Data visualisation,,4
+Task,,Build the first guided report flow,<p>Create the step-by-step flow and the Guided or Freeform start page.</p>,,Frontend; Guided report; API,,3
+Task,,"Pick up economies, years and indicators from the request","<p>Read them from the author's text and preselect them, with sample text and examples.</p>",,Frontend; Guided report; API,,3
+Task,,Connect the guided flow to live report generation,"<p>Send the chosen pages and sources to the API, which plans and generates the report.</p>",,Frontend; Guided report; API,,3
+Task,,Add the generating screen and Edit the request,"<p>Show progress until the report is ready, and let the author go back through the filled-in steps.</p>",,Frontend; Guided report; API,,3
+Task,,"Improve the steps, templates and year picker","<p>Add the progress card and template descriptions, and a compact slider for years.</p>",,Frontend; Guided report; API,,2
+Task,,Add the verified badge and evidence panel,"<p>Show value, unit, indicator, economy, period, source and method in a side panel.</p>",,Frontend; Evidence; Reports,,2
+Task,,Add finalising and version checks,"<p>Create numbered versions with a verified count and checks, and lock the PDF until one exists.</p>",,Frontend; Evidence; Reports,,3
+Task,,Build the Reports page,"<p>List the current draft and finalised versions, and open a version as a new draft.</p>",,Frontend; Evidence; Reports,,2
+Task,,Replace status chips with verification ticks,"<p>Show grey and blue ticks on each widget, with a note and a link to the evidence.</p>",,Frontend; Evidence; Reports,,1
+Task,,Build the PDF print layout,"<p>Add the cover, contents, header and footer to the printed report.</p>",,Frontend; Export,,2
+Task,,"Export to Word, PowerPoint and HTML",<p>Create the three exports and the download menu.</p>,,Frontend; Export,,4
+Task,,Add the report JSON panel,<p>Show the report's structure as JSON in a panel beside the canvas.</p>,,Frontend; Export,,1
+Task,,Build the typed API client,"<p>Add one function for each endpoint, with sign-in headers, error handling and streaming.</p>",,Frontend; Backend; API; Data360,,3
+Task,,Add one data mode and separate the sample code,"<p>Set live or demo in one place, move sample code to its own folder and guard it with a lint rule.</p>",,Frontend; Backend; API; Data360,,3
+Task,,Add the server-side API proxy,"<p>Send API calls through the app's server, which adds the token.</p>",,Frontend; Backend; API; Data360,,2
+Task,,Show live reports on the Reports page,"<p>List the API's reports, including those without a verified count.</p>",,Frontend; Backend; API; Data360,,1
+Task,,"Improve Data360 calls, number checks and report plans in the backend","<p>Retry Data360 calls, check chat numbers, accept image edits and avoid repeated figures. Merged in KG-Report-BE pull request 3.</p>",,Frontend; Backend; API; Data360,,3
+Task,,Build the At a glance scorecard,<p>Create the full-screen scorecard with numbered cards.</p>,,Frontend; Journey; Prototype,,3
+Task,,Build the In depth view and lens switch,"<p>Add the section menu, the sections and the control to change lens.</p>",,Frontend; Journey; Prototype,,3
+Task,,Write the demo-mode browser tests,"<p>Add Playwright tests for the canvas, chat, pages, reports and widgets.</p>",,Frontend; Testing; Documentation,,3
+Task,,Write the live-mode tests and mock API,"<p>Test the main journeys against a mock API, including a check that no sample data appears.</p>",,Frontend; Testing; Documentation,,3
