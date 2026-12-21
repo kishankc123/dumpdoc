@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hero: image left, text right</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap">
+<style>
+  /* ---------- Design tokens (from the AI Ready Solution Framework) ---------- */
+  :root {
+    --brand-navy: #002244;
+    --navy-deep: #00172E;
+    --brand-blue: #009FDA;
+    --brand-blue-dark: #0071BC;
+    --brand-blue-light: #E6F5FB;
+    --seq-2: #B3DEF2;
+    --seq-3: #66BFE6;
+    --neutral-100: #F2F4F6;
+    --neutral-200: #E4E7EA;
+    --neutral-300: #C8CDD2;
+    --neutral-700: #4D4D4D;
+    --neutral-900: #1A1A1A;
+    --white: #FFFFFF;
+
+    --font: "Open Sans", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    --fs-display: clamp(40px, 5.2vw, 76px);
+    --fs-lead: clamp(17px, 1.35vw, 20px);
+    --fs-body: 16px;
+    --fs-caption: 13px;
+
+    --radius-card: 16px;
+    --radius-tile: 10px;
+    --radius-chip: 999px;
+    --pad-x: clamp(24px, 5vw, 72px);
+  }
+
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: var(--font); color: var(--neutral-900); background: #F8F9FA; -webkit-font-smoothing: antialiased; }
+
+  /* ---------- Top bar ---------- */
+  .topbar {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 64px; padding: 0 var(--pad-x);
+    background: var(--white); border-bottom: 1px solid var(--neutral-200);
+  }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: 17px; color: var(--navy-deep); text-decoration: none; }
+  .brand-mark { width: 34px; height: 34px; border-radius: var(--radius-tile); border: 1px solid var(--neutral-200); display: grid; place-items: center; }
+  .topbar nav { display: flex; align-items: center; gap: 24px; }
+  .topbar nav a { color: var(--neutral-900); text-decoration: none; font-weight: 600; font-size: 15px; }
+  .avatar { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--neutral-200); display: grid; place-items: center; font-size: 13px; font-weight: 700; }
+
+  /* ---------- Hero: image left, text right ---------- */
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(32px, 5vw, 96px);
+    min-height: calc(100vh - 64px);
+    padding: clamp(40px, 6vw, 88px) var(--pad-x);
+    max-width: 1440px; margin: 0 auto;
+  }
+
+  .hero-media {
+    position: relative;
+    border-radius: var(--radius-card);
+    background: radial-gradient(120% 90% at 30% 20%, var(--white) 0%, var(--brand-blue-light) 55%, #D3ECF8 100%);
+    border: 1px solid var(--neutral-200);
+    aspect-ratio: 5 / 4;
+    overflow: hidden;
+    display: grid; place-items: center;
+  }
+  /* Swap the inline SVG for your own image: <img src="your-image.png" alt="..."> */
+  .hero-media img, .hero-media svg { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  .media-chip {
+    position: absolute; left: 20px; top: 20px;
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 8px 14px; border-radius: var(--radius-chip);
+    background: var(--white); border: 1px solid var(--neutral-200);
+    font-size: var(--fs-caption); color: var(--neutral-700);
+    box-shadow: 0 4px 16px rgba(0, 34, 68, .08);
+  }
+  .media-chip .dot { width: 8px; height: 8px; border-radius: 50%; background: #2E9E5B; }
+
+  .hero-copy { max-width: 560px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: var(--fs-caption); font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--brand-blue-dark); margin-bottom: 20px;
+  }
+  .eyebrow::before { content: ""; width: 24px; height: 2px; background: var(--brand-blue); }
+
+  .hero h1 {
+    font-size: var(--fs-display); line-height: 1.04; letter-spacing: -0.035em; font-weight: 600;
+    color: var(--neutral-900); text-wrap: balance;
+  }
+  .lead {
+    margin-top: 24px; font-size: var(--fs-lead); line-height: 1.6; color: var(--neutral-700); max-width: 34em;
+  }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    height: 52px; padding: 0 26px; border-radius: var(--radius-chip);
+    font: 600 16px/1 var(--font); text-decoration: none; transition: background .15s, border-color .15s;
+  }
+  .btn-primary { background: var(--neutral-900); color: var(--white); }
+  .btn-primary:hover { background: var(--brand-navy); }
+  .btn-secondary { border: 1px solid var(--neutral-300); color: var(--neutral-900); background: var(--white); }
+  .btn-secondary:hover { border-color: var(--neutral-900); }
+  .btn:focus-visible { outline: 3px solid var(--brand-blue); outline-offset: 3px; }
+
+  .proof { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--neutral-200); list-style: none; padding-left: 0; }
+  .proof li { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--neutral-700); }
+  .proof li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--brand-blue-dark); }
+
+  /* ---------- Responsive: stack, image first ---------- */
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; min-height: auto; }
+    .hero-media { aspect-ratio: 4 / 3; }
+    .topbar nav a.hide-sm { display: none; }
+  }
+  @media (max-width: 560px) {
+    .brand { font-size: 15px; gap: 10px; }
+    .media-chip { display: none; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .wire { stroke-dasharray: 4 5; animation: flow 1.6s linear infinite; }
+    .float { animation: bob 6s ease-in-out infinite; }
+    .float-b { animation-duration: 8s; animation-delay: -2s; }
+    @keyframes flow { to { stroke-dashoffset: -18; } }
+    @keyframes bob { 50% { transform: translateY(-6px); } }
+  }
+  @media (prefers-reduced-motion: reduce) { .wire { stroke-dasharray: 4 5; } }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#">
+    <span class="brand-mark" aria-hidden="true">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0071BC" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20M4 7h16M4 17h16"/></svg>
+    </span>
+    Development Data Workbench
+  </a>
+  <nav aria-label="Main">
+    <a class="hide-sm" href="#">Workspace</a>
+    <span class="avatar" aria-label="Account">DA</span>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+
+    <!-- LEFT: image slot -->
+    <figure class="hero-media">
+      <!-- Replace this SVG with: <img src="path/to/image.png" alt="Describe the image"> -->
+      <svg viewBox="0 0 600 480" role="img" aria-label="Design tokens, components and patterns linked step by step, building up into a finished product screen">
+        <defs>
+          <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#B3DEF2" opacity=".7"/></pattern>
+          <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#002244" flood-opacity=".12"/></filter>
+          <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+        </defs>
+        <rect width="600" height="480" fill="url(#grid)"/>
+
+        <!-- floating accent cubes -->
+        <g class="float" opacity=".9">
+          <path d="M90 142L104 150L90 158L76 150Z" fill="#E6F5FB" stroke="#9FCFEA"/><path d="M76 150L90 158L90 172L76 164Z" fill="#B3DEF2"/><path d="M90 158L104 150L104 164L90 172Z" fill="#66BFE6"/>
+          <path d="M560 281L576 290L560 299L544 290Z" fill="#E6F5FB" stroke="#9FCFEA"/><path d="M544 290L560 299L560 315L544 306Z" fill="#B3DEF2"/><path d="M560 299L576 290L576 306L560 315Z" fill="#66BFE6"/>
+        </g>
+        <g class="float float-b" opacity=".8">
+          <path d="M210 104L220 110L210 116L200 110Z" fill="#E6F5FB" stroke="#9FCFEA"/><path d="M200 110L210 116L210 126L200 120Z" fill="#B3DEF2"/><path d="M210 116L220 110L220 120L210 126Z" fill="#66BFE6"/>
+          <path d="M330 434L341 440L330 446L319 440Z" fill="#E6F5FB" stroke="#9FCFEA"/><path d="M319 440L330 446L330 457L319 451Z" fill="#B3DEF2"/><path d="M330 446L341 440L341 451L330 457Z" fill="#66BFE6"/>
+          <path d="M520 415L529 420L520 425L511 420Z" fill="#E6F5FB" stroke="#9FCFEA"/><path d="M511 420L520 425L520 434L511 429Z" fill="#B3DEF2"/><path d="M520 425L529 420L529 429L520 434Z" fill="#66BFE6"/>
+        </g>
+
+        <!-- ground glow -->
+        <ellipse cx="290" cy="330" rx="220" ry="60" fill="#66BFE6" opacity=".18" filter="url(#soft)" transform="rotate(-28 290 330)"/>
+
+        <!-- wires -->
+        <g fill="none" stroke="#0071BC" stroke-width="1.6" stroke-linecap="round">
+          <path class="wire" d="M190 378C235 378 280 366 280 334"/>
+          <path class="wire" d="M350 288C392 288 430 296 430 269"/>
+          <path class="wire" d="M430 175C430 152 470 160 470 138"/>
+        </g>
+        <g fill="#009FDA"><circle cx="190" cy="378" r="3.5"/><circle cx="350" cy="288" r="3.5"/><circle cx="430" cy="175" r="3.5"/><circle cx="470" cy="137" r="3.5"/></g>
+
+        <!-- 01 Tokens slab -->
+        <path d="M50 370L120 410L120 422L50 382Z" fill="#D3ECF8"/>
+        <path d="M120 410L190 370L190 382L120 422Z" fill="#B3DEF2"/>
+        <path d="M120 330L190 370L120 410L50 370Z" fill="#FFFFFF" stroke="#9FCFEA"/>
+        <g transform="matrix(.7 -.4 .7 .4 50 370)">
+          <rect x="10" y="10" width="24" height="24" rx="4" fill="#002244"/><rect x="38" y="10" width="24" height="24" rx="4" fill="#0071BC"/><rect x="66" y="10" width="24" height="24" rx="4" fill="#009FDA"/>
+          <rect x="10" y="38" width="24" height="24" rx="4" fill="#66BFE6"/><rect x="38" y="38" width="24" height="24" rx="4" fill="#B3DEF2"/><rect x="66" y="38" width="24" height="24" rx="4" fill="#00807A"/>
+          <rect x="10" y="66" width="24" height="24" rx="4" fill="#7B4FA3"/><rect x="38" y="66" width="24" height="24" rx="4" fill="#C8CDD2"/><rect x="66" y="66" width="24" height="24" rx="4" fill="#1A1A1A"/>
+        </g>
+
+        <!-- 02 Components slab -->
+        <path d="M210 280L280 320L280 332L210 292Z" fill="#D3ECF8"/>
+        <path d="M280 320L350 280L350 292L280 332Z" fill="#B3DEF2"/>
+        <path d="M280 240L350 280L280 320L210 280Z" fill="#FFFFFF" stroke="#9FCFEA"/>
+        <g transform="matrix(.7 -.4 .7 .4 210 280)">
+          <rect x="10" y="10" width="58" height="18" rx="9" fill="#002244"/>
+          <rect x="10" y="38" width="34" height="16" rx="8" fill="#0071BC"/><circle cx="36" cy="46" r="6" fill="#FFFFFF"/>
+          <rect x="54" y="38" width="16" height="16" rx="4" fill="#FFFFFF" stroke="#0071BC" stroke-width="2"/><path d="M57 46l4 4 6-8" fill="none" stroke="#0071BC" stroke-width="2.4"/>
+          <rect x="10" y="68" width="12" height="22" rx="2" fill="#66BFE6"/><rect x="28" y="60" width="12" height="30" rx="2" fill="#66BFE6"/><rect x="46" y="72" width="12" height="18" rx="2" fill="#66BFE6"/><rect x="64" y="56" width="12" height="34" rx="2" fill="#0071BC"/>
+        </g>
+
+        <!-- 03 Patterns slab -->
+        <path d="M360 215L430 255L430 267L360 227Z" fill="#D3ECF8"/>
+        <path d="M430 255L500 215L500 227L430 267Z" fill="#B3DEF2"/>
+        <path d="M430 175L500 215L430 255L360 215Z" fill="#FFFFFF" stroke="#9FCFEA"/>
+        <g transform="matrix(.7 -.4 .7 .4 360 215)">
+          <rect x="8" y="8" width="84" height="14" rx="4" fill="#E4E7EA"/>
+          <rect x="8" y="28" width="40" height="64" rx="6" fill="#E6F5FB" stroke="#B3DEF2" stroke-width="1.5"/>
+          <polyline points="14,82 22,72 31,76 42,58" fill="none" stroke="#0071BC" stroke-width="3"/>
+          <rect x="54" y="28" width="38" height="30" rx="6" fill="#E6F5FB" stroke="#B3DEF2" stroke-width="1.5"/>
+          <rect x="54" y="62" width="38" height="30" rx="6" fill="#0071BC" opacity=".85"/>
+        </g>
+
+        <!-- 04 Product screen -->
+        <g filter="url(#shadow)">
+          <rect x="390" y="18" width="190" height="118" rx="12" fill="#FFFFFF" stroke="#E4E7EA"/>
+        </g>
+        <g fill="#C8CDD2"><circle cx="404" cy="32" r="3"/><circle cx="414" cy="32" r="3"/><circle cx="424" cy="32" r="3"/></g>
+        <text x="404" y="56" font-family="Open Sans, sans-serif" font-size="12" font-weight="700" fill="#1A1A1A">Compare economies</text>
+        <g fill="#66BFE6"><rect x="404" y="98" width="10" height="22" rx="2"/><rect x="420" y="86" width="10" height="34" rx="2"/><rect x="436" y="92" width="10" height="28" rx="2"/><rect x="452" y="74" width="10" height="46" rx="2"/></g>
+        <rect x="468" y="80" width="10" height="40" rx="2" fill="#0071BC"/>
+        <text x="494" y="92" font-family="Open Sans, sans-serif" font-size="20" font-weight="700" fill="#1A1A1A">94.6%</text>
+        <rect x="494" y="102" width="72" height="18" rx="9" fill="#E8F5EE"/>
+        <circle cx="505" cy="111" r="4" fill="#2E9E5B"/>
+        <text x="514" y="115" font-family="Open Sans, sans-serif" font-size="10" font-weight="600" fill="#1E7A47">Sourced</text>
+
+        <!-- step labels -->
+        <g font-family="Open Sans, sans-serif" font-size="11" font-weight="600">
+          <rect x="30" y="300" width="92" height="24" rx="12" fill="#FFFFFF" stroke="#E4E7EA"/><text x="44" y="316" fill="#0071BC">01</text><text x="62" y="316" fill="#1A1A1A">Tokens</text>
+          <rect x="182" y="210" width="114" height="24" rx="12" fill="#FFFFFF" stroke="#E4E7EA"/><text x="196" y="226" fill="#0071BC">02</text><text x="214" y="226" fill="#1A1A1A">Components</text>
+          <rect x="318" y="145" width="100" height="24" rx="12" fill="#FFFFFF" stroke="#E4E7EA"/><text x="332" y="161" fill="#0071BC">03</text><text x="350" y="161" fill="#1A1A1A">Patterns</text>
+          <rect x="294" y="60" width="88" height="24" rx="12" fill="#002244"/><text x="308" y="76" fill="#66BFE6">04</text><text x="326" y="76" fill="#FFFFFF">Product</text>
+        </g>
+      </svg>
+      <figcaption class="media-chip"><span class="dot" aria-hidden="true"></span><span>Built from approved parts<span class="src"> · WBG Foundry</span></span></figcaption>
+    </figure>
+
+    <!-- RIGHT: text -->
+    <div class="hero-copy">
+      <p class="eyebrow">WBG Foundry</p>
+      <h1 id="hero-title">The platform behind every development product</h1>
+      <p class="lead">It gathers the data, checks every number against its source, and creates what you need: reports, slide decks, dashboards or a single widget.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#">Open workspace</a>
+        <a class="btn btn-secondary" href="#">See how it works</a>
+      </div>
+      <ul class="proof">
+        <li>Data360</li>
+        <li>Every number sourced</li>
+        <li>PDF, Word, PowerPoint, web</li>
+      </ul>
+    </div>
+
+  </section>
+</main>
+</body>
+</html>
