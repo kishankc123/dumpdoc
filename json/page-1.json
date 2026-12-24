@@ -1,0 +1,1265 @@
+{
+  "entity_type": "page",
+  "page_id": "page-1",
+  "index": 1,
+  "title": "Page 1",
+  "sections": [
+    {
+      "entity_type": "section",
+      "section_id": "page-1-section-1",
+      "index": 1,
+      "title": "Section 1",
+      "widgets": [
+        {
+          "entity_type": "widget",
+          "widget_id": "narrative",
+          "widget_instance_id": "narrative-01",
+          "kind": "narrative",
+          "visual": "text",
+          "template": null,
+          "legend": null,
+          "title": "Overview",
+          "description": "",
+          "citation": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+          "size": "full",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 960,
+            "height": 161
+          },
+          "hidden": false,
+          "proposed": false,
+          "content": {
+            "kind": "narrative",
+            "api": {
+              "id": "wid_6df39c9ff213",
+              "type": "narrative",
+              "title": "Overview",
+              "state": "draft",
+              "width": "full",
+              "row_version": 2,
+              "schema_version": 1,
+              "source_line": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+              "verified": {
+                "n": 4,
+                "m": 4
+              },
+              "failure": null,
+              "plan": null,
+              "content": {
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "children": [
+                      {
+                        "text": "Albania and Andorra posted robust rebounds after the pandemic‑induced contractions of 2020. Albania recorded "
+                      },
+                      {
+                        "claim": "clm_54b67a85740e",
+                        "display": "8.92",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent growth in 2021. Andorra recorded "
+                      },
+                      {
+                        "claim": "clm_69933fd25a78",
+                        "display": "8.29",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent growth in 2021.\nBoth economies continued positive expansion, with Albania at "
+                      },
+                      {
+                        "claim": "clm_58c3e95b653a",
+                        "display": "4.49",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent in 2022 and Andorra at "
+                      },
+                      {
+                        "claim": "clm_237d37dd46b2",
+                        "display": "9.56",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent in 2022. The post‑2020 period shows sustained upward momentum through 2025, with annual growth remaining positive in both economies. The trend reflects resilience in domestic demand and external trade, supporting continued economic performance. Policy makers can note the consistency of this recovery."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "insight": null,
+              "proposal": null,
+              "layout": {
+                "height_px": 161
+              },
+              "section": {
+                "id": "overview",
+                "title": "Overview",
+                "about": null,
+                "covers": "Summarize the central analytical message on regional trends, noting overall direction of growth and labor market dynamics without presenting specific figures.",
+                "from": [
+                  "wid_131fb01486f9"
+                ]
+              }
+            }
+          },
+          "anatomy": {
+            "version_id": null,
+            "context_id": null,
+            "query_ids": [],
+            "authorship": "user-authored",
+            "created_by": null,
+            "created_at": null,
+            "verified_by": null,
+            "last_refreshed_at": null,
+            "data_version": null,
+            "classification": null,
+            "route": null,
+            "quality_score": null,
+            "tags": {
+              "topics": [],
+              "economies": [],
+              "indicators": []
+            },
+            "analytics": null
+          }
+        }
+      ]
+    },
+    {
+      "entity_type": "section",
+      "section_id": "page-1-section-2",
+      "index": 2,
+      "title": "Section 2",
+      "widgets": [
+        {
+          "entity_type": "widget",
+          "widget_id": "narrative",
+          "widget_instance_id": "narrative-02",
+          "kind": "narrative",
+          "visual": "text",
+          "template": null,
+          "legend": null,
+          "title": "Comparison",
+          "description": "",
+          "citation": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+          "size": "full",
+          "frame": {
+            "x": 0,
+            "y": 185,
+            "width": 960,
+            "height": 81
+          },
+          "hidden": false,
+          "proposed": false,
+          "content": {
+            "kind": "narrative",
+            "api": {
+              "id": "wid_79fd9b17c02b",
+              "type": "narrative",
+              "title": "Comparison",
+              "state": "draft",
+              "width": "full",
+              "row_version": 8,
+              "schema_version": 1,
+              "source_line": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+              "verified": {
+                "n": 2,
+                "m": 2
+              },
+              "failure": null,
+              "plan": null,
+              "content": {
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "children": [
+                      {
+                        "text": "GDP (annual % growth) in 2025 was highest in Andorra, at "
+                      },
+                      {
+                        "claim": "clm_052722c3d1b2",
+                        "display": "3.87",
+                        "verified": true
+                      },
+                      {
+                        "text": ", and lowest in Albania, at "
+                      },
+                      {
+                        "claim": "clm_48397d4f469e",
+                        "display": "3.66",
+                        "verified": true
+                      },
+                      {
+                        "text": "."
+                      }
+                    ]
+                  }
+                ],
+                "style": {
+                  "size": 14,
+                  "family": "sans",
+                  "bold": false,
+                  "italic": false,
+                  "align": "center",
+                  "color": "navy"
+                }
+              },
+              "insight": null,
+              "proposal": null,
+              "layout": null,
+              "section": {
+                "id": "comparison",
+                "title": "Comparison",
+                "about": null,
+                "covers": "Compare individual LAC economies’ relative performance over the period, highlighting shifts, drivers, and contextual factors that differentiate early‑period from later‑period outcomes.",
+                "from": [
+                  "wid_131fb01486f9"
+                ]
+              }
+            }
+          },
+          "anatomy": {
+            "version_id": null,
+            "context_id": null,
+            "query_ids": [],
+            "authorship": "user-authored",
+            "created_by": null,
+            "created_at": null,
+            "verified_by": null,
+            "last_refreshed_at": null,
+            "data_version": null,
+            "classification": null,
+            "route": null,
+            "quality_score": null,
+            "tags": {
+              "topics": [],
+              "economies": [],
+              "indicators": []
+            },
+            "analytics": null
+          }
+        }
+      ]
+    },
+    {
+      "entity_type": "section",
+      "section_id": "page-1-section-3",
+      "index": 3,
+      "title": "Section 3",
+      "widgets": [
+        {
+          "entity_type": "widget",
+          "widget_id": "narrative",
+          "widget_instance_id": "narrative-03",
+          "kind": "narrative",
+          "visual": "text",
+          "template": null,
+          "legend": null,
+          "title": "Conclusion",
+          "description": "",
+          "citation": "",
+          "size": "full",
+          "frame": {
+            "x": 0,
+            "y": 290,
+            "width": 960,
+            "height": 80
+          },
+          "hidden": false,
+          "proposed": false,
+          "content": {
+            "kind": "narrative",
+            "api": {
+              "id": "wid_cc99b0f62833",
+              "type": "narrative",
+              "title": "Conclusion",
+              "state": "draft",
+              "width": "full",
+              "row_version": 1,
+              "schema_version": 1,
+              "source_line": null,
+              "verified": {
+                "n": 0,
+                "m": 0
+              },
+              "failure": null,
+              "plan": null,
+              "content": {
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "children": [
+                      {
+                        "text": "Between the first and the last value of the period, GDP (annual % growth) rose in Andorra and fell in Albania. The data show how the values moved. They do not show why."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "insight": null,
+              "proposal": null,
+              "layout": null,
+              "section": {
+                "id": "conclusion",
+                "title": "Conclusion",
+                "about": null,
+                "covers": "Synthesize insights, outline policy implications for senior managers, and flag remaining data gaps or uncertainties that limit definitive conclusions.",
+                "from": [
+                  "wid_131fb01486f9"
+                ]
+              }
+            }
+          },
+          "anatomy": {
+            "version_id": null,
+            "context_id": null,
+            "query_ids": [],
+            "authorship": "user-authored",
+            "created_by": null,
+            "created_at": null,
+            "verified_by": null,
+            "last_refreshed_at": null,
+            "data_version": null,
+            "classification": null,
+            "route": null,
+            "quality_score": null,
+            "tags": {
+              "topics": [],
+              "economies": [],
+              "indicators": []
+            },
+            "analytics": null
+          }
+        }
+      ]
+    },
+    {
+      "entity_type": "section",
+      "section_id": "page-1-section-4",
+      "index": 4,
+      "title": "Section 4",
+      "widgets": [
+        {
+          "entity_type": "widget",
+          "widget_id": "narrative",
+          "widget_instance_id": "narrative-04",
+          "kind": "narrative",
+          "visual": "text",
+          "template": null,
+          "legend": null,
+          "title": "Introduction",
+          "description": "",
+          "citation": "",
+          "size": "full",
+          "frame": {
+            "x": 0,
+            "y": 394,
+            "width": 960,
+            "height": 140
+          },
+          "hidden": false,
+          "proposed": false,
+          "content": {
+            "kind": "narrative",
+            "api": {
+              "id": "wid_464fdaca0f13",
+              "type": "narrative",
+              "title": "Introduction",
+              "state": "draft",
+              "width": "full",
+              "row_version": 1,
+              "schema_version": 1,
+              "source_line": null,
+              "verified": {
+                "n": 0,
+                "m": 0
+              },
+              "failure": null,
+              "plan": null,
+              "content": {
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "children": [
+                      {
+                        "text": "This thematic brief examines annual GDP growth for the economies of Albania and Andorra over the 2016‑2025 period. It explains why tracking growth trends matters to senior managers overseeing regional economic performance, providing context for policy and investment decisions. The introduction outlines the scope, the indicator—gross domestic product growth expressed in percent—and the time frame. The brief is organized into an overview, a detailed GDP growth section, a comparative analysis, and a concluding synthesis. Throughout, the analysis remains analytical, concise, and oriented to the informational needs of senior management."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "insight": null,
+              "proposal": null,
+              "layout": {
+                "height_px": 140
+              },
+              "section": {
+                "id": "introduction",
+                "title": "Introduction",
+                "about": null,
+                "covers": "Introduce the brief’s purpose, define the 2016‑2025 scope on LAC GDP growth and unemployment, and outline the report’s structure for senior management.",
+                "from": [
+                  "wid_131fb01486f9"
+                ]
+              }
+            }
+          },
+          "anatomy": {
+            "version_id": null,
+            "context_id": null,
+            "query_ids": [],
+            "authorship": "user-authored",
+            "created_by": null,
+            "created_at": null,
+            "verified_by": null,
+            "last_refreshed_at": null,
+            "data_version": null,
+            "classification": null,
+            "route": null,
+            "quality_score": null,
+            "tags": {
+              "topics": [],
+              "economies": [],
+              "indicators": []
+            },
+            "analytics": null
+          }
+        }
+      ]
+    },
+    {
+      "entity_type": "section",
+      "section_id": "page-1-section-5",
+      "index": 5,
+      "title": "Section 5",
+      "widgets": [
+        {
+          "entity_type": "widget",
+          "widget_id": "combined",
+          "widget_instance_id": "combined-01",
+          "kind": "live-combined",
+          "visual": "live-combined",
+          "template": null,
+          "legend": null,
+          "title": "GDP growth: overview with chart and table",
+          "description": "",
+          "citation": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+          "size": "third",
+          "frame": {
+            "x": 0,
+            "y": 558,
+            "width": 304,
+            "height": 380
+          },
+          "hidden": false,
+          "proposed": false,
+          "content": {
+            "kind": "live-combined",
+            "api": {
+              "id": "wid_131fb01486f9",
+              "type": "combined",
+              "title": "GDP growth: overview with chart and table",
+              "state": "draft",
+              "width": "third",
+              "row_version": 24,
+              "schema_version": 1,
+              "source_line": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+              "verified": {
+                "n": 46,
+                "m": 46
+              },
+              "failure": null,
+              "plan": {
+                "indicator": {
+                  "source": "data360",
+                  "database": "WB_WDI",
+                  "id": "WB_WDI_NY_GDP_MKTP_KD_ZG",
+                  "name": "GDP (annual % growth)"
+                },
+                "economies": [
+                  "ALB",
+                  "AND"
+                ],
+                "period": {
+                  "from": 2016,
+                  "to": 2025
+                },
+                "elements": [
+                  {
+                    "type": "kpi",
+                    "chart_type": null,
+                    "figures": "all",
+                    "topic": null,
+                    "beside": false,
+                    "indicator": null
+                  },
+                  {
+                    "type": "narrative",
+                    "chart_type": null,
+                    "figures": null,
+                    "topic": null,
+                    "beside": false,
+                    "indicator": null
+                  },
+                  {
+                    "type": "kpi",
+                    "chart_type": null,
+                    "figures": "all",
+                    "topic": null,
+                    "beside": false,
+                    "indicator": null
+                  },
+                  {
+                    "type": "chart",
+                    "chart_type": "line",
+                    "figures": null,
+                    "topic": null,
+                    "beside": false,
+                    "indicator": null
+                  },
+                  {
+                    "type": "kpi",
+                    "chart_type": null,
+                    "figures": "one",
+                    "topic": null,
+                    "beside": false,
+                    "indicator": null
+                  },
+                  {
+                    "type": "table",
+                    "chart_type": null,
+                    "figures": null,
+                    "topic": null,
+                    "beside": false,
+                    "indicator": null
+                  }
+                ]
+              },
+              "content": {
+                "elements": [
+                  {
+                    "type": "kpi",
+                    "content": {
+                      "items": [
+                        {
+                          "label": "Albania, 2025",
+                          "value": {
+                            "claim": "clm_48397d4f469e",
+                            "display": "3.66",
+                            "verified": true
+                          },
+                          "unit": "%",
+                          "period": "2025"
+                        },
+                        {
+                          "label": "Andorra, 2025",
+                          "value": {
+                            "claim": "clm_052722c3d1b2",
+                            "display": "3.87",
+                            "verified": true
+                          },
+                          "unit": "%",
+                          "period": "2025"
+                        }
+                      ],
+                      "figures": "all"
+                    }
+                  },
+                  {
+                    "type": "narrative",
+                    "content": {
+                      "blocks": [
+                        {
+                          "type": "paragraph",
+                          "children": [
+                            {
+                              "text": "We can add another text here also. This is an atomic element."
+                            }
+                          ]
+                        }
+                      ],
+                      "style": {
+                        "size": 20,
+                        "family": "serif",
+                        "bold": false,
+                        "italic": false,
+                        "align": "start",
+                        "color": "primary"
+                      }
+                    }
+                  },
+                  {
+                    "type": "kpi",
+                    "content": {
+                      "items": [
+                        {
+                          "label": "Albania, 2025",
+                          "value": {
+                            "claim": "clm_48397d4f469e",
+                            "display": "3.66",
+                            "verified": true
+                          },
+                          "unit": "%",
+                          "period": "2025"
+                        },
+                        {
+                          "label": "Andorra, 2025",
+                          "value": {
+                            "claim": "clm_052722c3d1b2",
+                            "display": "3.87",
+                            "verified": true
+                          },
+                          "unit": "%",
+                          "period": "2025"
+                        }
+                      ],
+                      "figures": "all"
+                    }
+                  },
+                  {
+                    "type": "chart",
+                    "content": {
+                      "chart_type": "line",
+                      "allowed_chart_types": [
+                        "line",
+                        "bar",
+                        "area",
+                        "pie",
+                        "scatter"
+                      ],
+                      "x": {
+                        "title": "Year"
+                      },
+                      "y": {
+                        "title": "GDP (annual % growth)",
+                        "unit": "%"
+                      },
+                      "series": [
+                        {
+                          "name": "Albania",
+                          "economy": "ALB",
+                          "points": [
+                            {
+                              "x": "2016",
+                              "y": 4.501905,
+                              "claim": "clm_3438d30b1f6a",
+                              "display": "4.50",
+                              "verified": true
+                            },
+                            {
+                              "x": "2017",
+                              "y": 2.362957,
+                              "claim": "clm_2bbf1adb0b70",
+                              "display": "2.36",
+                              "verified": true
+                            },
+                            {
+                              "x": "2018",
+                              "y": 3.802436,
+                              "claim": "clm_df976f99bd6b",
+                              "display": "3.80",
+                              "verified": true
+                            },
+                            {
+                              "x": "2019",
+                              "y": 1.814015,
+                              "claim": "clm_2b195fa5664b",
+                              "display": "1.81",
+                              "verified": true
+                            },
+                            {
+                              "x": "2020",
+                              "y": -2.656172,
+                              "claim": "clm_3c2f91ebb873",
+                              "display": "-2.66",
+                              "verified": true
+                            },
+                            {
+                              "x": "2021",
+                              "y": 8.924305,
+                              "claim": "clm_54b67a85740e",
+                              "display": "8.92",
+                              "verified": true
+                            },
+                            {
+                              "x": "2022",
+                              "y": 4.489626,
+                              "claim": "clm_58c3e95b653a",
+                              "display": "4.49",
+                              "verified": true
+                            },
+                            {
+                              "x": "2023",
+                              "y": 4.010972,
+                              "claim": "clm_820fcd87a4a9",
+                              "display": "4.01",
+                              "verified": true
+                            },
+                            {
+                              "x": "2024",
+                              "y": 4.028584,
+                              "claim": "clm_924bf75315ad",
+                              "display": "4.03",
+                              "verified": true
+                            },
+                            {
+                              "x": "2025",
+                              "y": 3.66006,
+                              "claim": "clm_48397d4f469e",
+                              "display": "3.66",
+                              "verified": true
+                            }
+                          ]
+                        },
+                        {
+                          "name": "Andorra",
+                          "economy": "AND",
+                          "points": [
+                            {
+                              "x": "2016",
+                              "y": 3.709678,
+                              "claim": "clm_49db78bc1a8a",
+                              "display": "3.71",
+                              "verified": true
+                            },
+                            {
+                              "x": "2017",
+                              "y": 0.346072,
+                              "claim": "clm_1ccbaf480678",
+                              "display": "0.35",
+                              "verified": true
+                            },
+                            {
+                              "x": "2018",
+                              "y": 1.588765,
+                              "claim": "clm_8ae5d733f33d",
+                              "display": "1.59",
+                              "verified": true
+                            },
+                            {
+                              "x": "2019",
+                              "y": 2.015548,
+                              "claim": "clm_5d593484796e",
+                              "display": "2.02",
+                              "verified": true
+                            },
+                            {
+                              "x": "2020",
+                              "y": -11.18394,
+                              "claim": "clm_fb5092660959",
+                              "display": "-11.18",
+                              "verified": true
+                            },
+                            {
+                              "x": "2021",
+                              "y": 8.286779,
+                              "claim": "clm_69933fd25a78",
+                              "display": "8.29",
+                              "verified": true
+                            },
+                            {
+                              "x": "2022",
+                              "y": 9.564612,
+                              "claim": "clm_237d37dd46b2",
+                              "display": "9.56",
+                              "verified": true
+                            },
+                            {
+                              "x": "2023",
+                              "y": 2.583555,
+                              "claim": "clm_2bd44f73a891",
+                              "display": "2.58",
+                              "verified": true
+                            },
+                            {
+                              "x": "2024",
+                              "y": 3.849161,
+                              "claim": "clm_a4d2c1381c45",
+                              "display": "3.85",
+                              "verified": true
+                            },
+                            {
+                              "x": "2025",
+                              "y": 3.868035,
+                              "claim": "clm_052722c3d1b2",
+                              "display": "3.87",
+                              "verified": true
+                            }
+                          ]
+                        }
+                      ],
+                      "description": "Line chart of GDP growth in Albania, Andorra from 2016 to 2025."
+                    }
+                  },
+                  {
+                    "type": "kpi",
+                    "content": {
+                      "items": [
+                        {
+                          "label": "Albania, 2025",
+                          "value": {
+                            "claim": "clm_48397d4f469e",
+                            "display": "3.66",
+                            "verified": true
+                          },
+                          "unit": "%",
+                          "period": "2025"
+                        },
+                        {
+                          "label": "Andorra, 2025",
+                          "value": {
+                            "claim": "clm_052722c3d1b2",
+                            "display": "3.87",
+                            "verified": true
+                          },
+                          "unit": "%",
+                          "period": "2025"
+                        }
+                      ],
+                      "figures": "one"
+                    }
+                  },
+                  {
+                    "type": "table",
+                    "content": {
+                      "columns": [
+                        {
+                          "key": "economy",
+                          "label": "Economy"
+                        },
+                        {
+                          "key": "period",
+                          "label": "Year"
+                        },
+                        {
+                          "key": "value",
+                          "label": "GDP growth",
+                          "unit": "%",
+                          "numeric": true
+                        }
+                      ],
+                      "rows": [
+                        {
+                          "economy": "Albania",
+                          "period": "2016",
+                          "value": {
+                            "claim": "clm_3438d30b1f6a",
+                            "display": "4.50",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Albania",
+                          "period": "2017",
+                          "value": {
+                            "claim": "clm_2bbf1adb0b70",
+                            "display": "2.36",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Albania",
+                          "period": "2018",
+                          "value": {
+                            "claim": "clm_df976f99bd6b",
+                            "display": "3.80",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Albania",
+                          "period": "2019",
+                          "value": {
+                            "claim": "clm_2b195fa5664b",
+                            "display": "1.81",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Albania",
+                          "period": "2020",
+                          "value": {
+                            "claim": "clm_3c2f91ebb873",
+                            "display": "-2.66",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Albania",
+                          "period": "2021",
+                          "value": {
+                            "claim": "clm_54b67a85740e",
+                            "display": "8.92",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Albania",
+                          "period": "2022",
+                          "value": {
+                            "claim": "clm_58c3e95b653a",
+                            "display": "4.49",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Albania",
+                          "period": "2023",
+                          "value": {
+                            "claim": "clm_820fcd87a4a9",
+                            "display": "4.01",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Albania",
+                          "period": "2024",
+                          "value": {
+                            "claim": "clm_924bf75315ad",
+                            "display": "4.03",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Albania",
+                          "period": "2025",
+                          "value": {
+                            "claim": "clm_48397d4f469e",
+                            "display": "3.66",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Andorra",
+                          "period": "2016",
+                          "value": {
+                            "claim": "clm_49db78bc1a8a",
+                            "display": "3.71",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Andorra",
+                          "period": "2017",
+                          "value": {
+                            "claim": "clm_1ccbaf480678",
+                            "display": "0.35",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Andorra",
+                          "period": "2018",
+                          "value": {
+                            "claim": "clm_8ae5d733f33d",
+                            "display": "1.59",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Andorra",
+                          "period": "2019",
+                          "value": {
+                            "claim": "clm_5d593484796e",
+                            "display": "2.02",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Andorra",
+                          "period": "2020",
+                          "value": {
+                            "claim": "clm_fb5092660959",
+                            "display": "-11.18",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Andorra",
+                          "period": "2021",
+                          "value": {
+                            "claim": "clm_69933fd25a78",
+                            "display": "8.29",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Andorra",
+                          "period": "2022",
+                          "value": {
+                            "claim": "clm_237d37dd46b2",
+                            "display": "9.56",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Andorra",
+                          "period": "2023",
+                          "value": {
+                            "claim": "clm_2bd44f73a891",
+                            "display": "2.58",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Andorra",
+                          "period": "2024",
+                          "value": {
+                            "claim": "clm_a4d2c1381c45",
+                            "display": "3.85",
+                            "verified": true
+                          }
+                        },
+                        {
+                          "economy": "Andorra",
+                          "period": "2025",
+                          "value": {
+                            "claim": "clm_052722c3d1b2",
+                            "display": "3.87",
+                            "verified": true
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              "insight": null,
+              "proposal": null,
+              "layout": {
+                "height_px": 380
+              }
+            }
+          },
+          "anatomy": {
+            "version_id": null,
+            "context_id": null,
+            "query_ids": [],
+            "authorship": "generated",
+            "created_by": null,
+            "created_at": null,
+            "verified_by": null,
+            "last_refreshed_at": null,
+            "data_version": null,
+            "classification": null,
+            "route": null,
+            "quality_score": null,
+            "tags": {
+              "topics": [],
+              "economies": [
+                "ALB",
+                "AND"
+              ],
+              "indicators": [
+                "GDP (annual % growth)"
+              ]
+            },
+            "analytics": null
+          }
+        },
+        {
+          "entity_type": "widget",
+          "widget_id": "narrative",
+          "widget_instance_id": "narrative-05",
+          "kind": "narrative",
+          "visual": "text",
+          "template": null,
+          "legend": null,
+          "title": "GDP growth since 2016",
+          "description": "",
+          "citation": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+          "size": "half",
+          "frame": {
+            "x": 328,
+            "y": 558,
+            "width": 632,
+            "height": 262
+          },
+          "hidden": false,
+          "proposed": false,
+          "content": {
+            "kind": "narrative",
+            "api": {
+              "id": "wid_30c12666c625",
+              "type": "narrative",
+              "title": "GDP growth since 2016",
+              "state": "draft",
+              "width": "half",
+              "row_version": 2,
+              "schema_version": 1,
+              "source_line": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+              "verified": {
+                "n": 15,
+                "m": 15
+              },
+              "failure": null,
+              "plan": null,
+              "content": {
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "children": [
+                      {
+                        "text": "Both Albania and Andorra experienced a sharp contraction in 2020, followed by strong rebounds in 2021 and continued positive growth through 2025. The data do not include unemployment rates or any economies in Latin America and the Caribbean, so those aspects cannot be addressed.\nAlbania’s growth ranged from "
+                      },
+                      {
+                        "claim": "clm_3438d30b1f6a",
+                        "display": "4.50",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent in 2016 to "
+                      },
+                      {
+                        "claim": "clm_2b195fa5664b",
+                        "display": "1.81",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent in 2019, fell to "
+                      },
+                      {
+                        "claim": "clm_3c2f91ebb873",
+                        "display": "-2.66",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent in 2020, and rose to "
+                      },
+                      {
+                        "claim": "clm_54b67a85740e",
+                        "display": "8.92",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent in 2021, remaining above "
+                      },
+                      {
+                        "claim": "clm_58c3e95b653a",
+                        "display": "4.49",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent in 2022, above "
+                      },
+                      {
+                        "claim": "clm_820fcd87a4a9",
+                        "display": "4.01",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent in 2023, and at "
+                      },
+                      {
+                        "claim": "clm_48397d4f469e",
+                        "display": "3.66",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent in 2025. Andorra’s growth varied between "
+                      },
+                      {
+                        "claim": "clm_49db78bc1a8a",
+                        "display": "3.71",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent in 2016 and "
+                      },
+                      {
+                        "claim": "clm_5d593484796e",
+                        "display": "2.02",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent in 2019, contracted to "
+                      },
+                      {
+                        "claim": "clm_fb5092660959",
+                        "display": "-11.18",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent in 2020, expanded to "
+                      },
+                      {
+                        "claim": "clm_69933fd25a78",
+                        "display": "8.29",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent in 2021 and "
+                      },
+                      {
+                        "claim": "clm_237d37dd46b2",
+                        "display": "9.56",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent in 2022, moderated to "
+                      },
+                      {
+                        "claim": "clm_2bd44f73a891",
+                        "display": "2.58",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent in 2023 and "
+                      },
+                      {
+                        "claim": "clm_a4d2c1381c45",
+                        "display": "3.85",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent in 2024, and reached "
+                      },
+                      {
+                        "claim": "clm_052722c3d1b2",
+                        "display": "3.87",
+                        "verified": true
+                      },
+                      {
+                        "text": " percent in 2025. Throughout the period, Andorra’s post‑pandemic growth in 2021 and 2022 was higher than Albania’s, while both economies maintained positive growth after 2021."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "insight": null,
+              "proposal": null,
+              "layout": {
+                "height_px": 262
+              }
+            }
+          },
+          "anatomy": {
+            "version_id": null,
+            "context_id": null,
+            "query_ids": [],
+            "authorship": "user-authored",
+            "created_by": null,
+            "created_at": null,
+            "verified_by": null,
+            "last_refreshed_at": null,
+            "data_version": null,
+            "classification": null,
+            "route": null,
+            "quality_score": null,
+            "tags": {
+              "topics": [],
+              "economies": [],
+              "indicators": []
+            },
+            "analytics": null
+          }
+        }
+      ]
+    }
+  ]
+}
