@@ -1,0 +1,18 @@
+// app screens, drawn at 1536x1024 each, in a 2x3 atlas
+export function atlas(){const W=1536,H=1024,c=document.createElement('canvas');c.width=W*2;c.height=H*3;const g=c.getContext('2d');
+const navy='#12335f',cy='#1b8fc0',lv='#7468c0',ink='#1a2c45',mu='#8fa3b8',F='"Google Sans","Helvetica Neue",Arial';
+const R=(x,y,w,h,r,f,s)=>{g.beginPath();g.roundRect(x,y,w,h,r);if(f){g.fillStyle=f;g.fill()}if(s){g.strokeStyle=s;g.stroke()}},T=(s,x,y,z,f=ink,w=500)=>{g.font=`${w} ${z}px ${F}`;g.fillStyle=f;g.fillText(s,x,y)};
+const cell=(i,fn)=>{g.save();g.translate((i%2)*W,Math.floor(i/2)*H);g.beginPath();g.rect(0,0,W,H);g.clip();fn();g.restore()};
+const chrome=(on)=>{R(0,0,W,H,0,'#f7fafc');R(0,0,W,96,0,on?navy:'#d5dee7');g.fillStyle=on?'#fff':'#eef3f7';g.beginPath();g.arc(62,48,20,0,7);g.fill();if(on){T('Nexus',100,61,36,'#fff',600);g.fillStyle='#7fcdec';g.beginPath();g.arc(W-60,48,24,0,7);g.fill()}R(0,96,270,H-96,0,on?'#eaeef8':'#edf1f5')};
+const nav=(full)=>['Overview','Projects','Countries','Reports','Settings'].forEach((n,k)=>{if(full){if(!k)R(22,132,226,64,14,'#d3dcf3');T(n,74,175+k*82,30,k?'#5a6e86':navy,k?500:600);R(38,152+k*82,22,22,6,k?'#a9b7c8':cy)}else R(38,150+k*82,170,24,12,'#a9bccd')});
+const box=[[310,220,370,210],[710,220,370,210],[1110,220,370,210],[310,470,740,490],[1090,470,390,490]];
+const dash=()=>{g.lineWidth=9;g.setLineDash([26,16]);box.forEach(b=>R(...b,22,'#bfdff0','#1479a8'));g.setLineDash([])};
+const comps=()=>{T('Overview',310,178,48,ink,600);R(1240,128,240,64,16,navy);T('New project',1272,171,30,'#fff',600);[['Projects',cy],['Countries',lv],['Partners',navy]].forEach(([n,c],k)=>{const b=box[k];R(...b,22,c);T(n,b[0]+34,b[1]+62,34,'#fff',600);R(b[0]+34,b[1]+98,190,34,17,'rgba(255,255,255,.92)');R(b[0]+34,b[1]+152,120,18,9,'rgba(255,255,255,.5)')});for(const b of box.slice(3)){g.shadowColor='rgba(20,60,110,.16)';g.shadowBlur=24;g.shadowOffsetY=8;R(...b,22,'#fff');g.shadowColor='transparent'}T('Funding over time',346,532,32,ink,600);T('By region',1126,532,32,ink,600)};
+const charts=()=>{for(let k=0;k<4;k++){R(346,610+k*85,668,3,0,'#e6edf3')}const p=[[350,850],[450,800],[550,822],[660,735],[770,752],[880,655],[1008,615]];const q=()=>{g.beginPath();g.moveTo(...p[0]);for(let i=1;i<p.length;i++){const m=(p[i-1][0]+p[i][0])/2;g.bezierCurveTo(m,p[i-1][1],m,p[i][1],...p[i])}};q();g.lineTo(1008,900);g.lineTo(350,900);const gr=g.createLinearGradient(0,600,0,900);gr.addColorStop(0,'rgba(27,143,192,.42)');gr.addColorStop(1,'rgba(27,143,192,0)');g.fillStyle=gr;g.fill();q();g.lineWidth=10;g.strokeStyle=cy;g.lineCap='round';g.stroke();[[150,lv],[230,cy],[190,navy],[290,'#4fb8dc'],[245,'#9d93da']].forEach(([h,c],k)=>R(1126+k*66,920-h,44,h,10,c))};
+cell(0,()=>chrome(false));
+cell(1,()=>{chrome(true);[['#12335f'],['#1b8fc0'],['#7468c0'],['#4fb8dc']].forEach(([c],k)=>R(340+k*284,230,250,250,40,c));T('Aa',340,740,230,navy,600);T('Aa',700,740,230,cy,400);R(1060,570,410,40,20,'#cbd8e4');R(1060,640,330,40,20,'#dbe5ee');R(1060,710,250,40,20,'#e6edf3')});
+cell(2,()=>{chrome(true);nav(false);R(310,130,300,50,25,'#b4c6d6');R(1240,128,240,64,16,'#b4c6d6');dash()});
+cell(3,()=>{chrome(true);nav(true);comps();for(let k=0;k<4;k++)R(346,600+k*82,660-k*110,30,15,'#e8eef4');for(let k=0;k<4;k++)R(1126,600+k*82,310-k*50,30,15,'#e8eef4')});
+cell(4,()=>{chrome(true);nav(true);comps();charts();R(770,494,250,54,27,'#ece9fa');T('✦ AI insight',796,532,30,'#5648ae',600)});
+cell(5,()=>{chrome(true);nav(true);comps();charts();R(770,494,250,54,27,'#ece9fa');T('✦ AI insight',796,532,30,'#5648ae',600);R(1130,14,250,68,34,'#1b9a6c');T('✓ Verified',1164,60,34,'#fff',600)});
+return c}
