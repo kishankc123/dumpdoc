@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Product JSON review</title>
+<style>
+:root{--bg:#f5f9fc;--card:#fff;--ink:#181f25;--head:#012740;--mute:#4b5e71;--line:#dae3eb;--line2:#586e84;--brand:#0071bc;--tint:#e9f7fd;--link:#b6490c;--linkbg:#fff4ec;--ok:#2f6d04;--err:#9d161d;--data:#0a5e5a;--databg:#e6f5f3;--code:#f1f5f9;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1622;--card:#13212f;--ink:#e3eaf1;--head:#f2f7fb;--mute:#a9bacb;--line:#2a3f54;--line2:#7f95aa;--brand:#2f8fce;--tint:#17324a;--link:#f5a37e;--linkbg:#35241c;--ok:#8fd66a;--err:#ffa3a3;--data:#7bd8cf;--databg:#12332f;--code:#0f1c2a;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:20px 24px 14px;border-bottom:1px solid var(--line);background:var(--card)}
+h1{margin:0;font-size:22px;color:var(--head);letter-spacing:-.01em}
+h2{margin:0;font-size:17px;color:var(--head)}h3{margin:0;font-size:14px;color:var(--head)}
+p{margin:0}.mute{color:var(--mute);font-size:13.5px}
+.steps{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:6px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+button,select,input,textarea{font:inherit;color:inherit}
+button{border:1px solid var(--line2);background:var(--card);border-radius:8px;padding:6px 12px;cursor:pointer;font-size:14px}
+button:hover:not(:disabled){background:var(--tint)}button:disabled{opacity:.45;cursor:default}
+button.main{background:#0071bc;border-color:#0071bc;color:#fff;font-weight:600}button.main:hover{background:#00538a!important}
+button.small{padding:3px 9px;font-size:13px}button.bad{color:var(--err);border-color:currentColor}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+main{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:16px;padding:16px 24px 40px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}
+.side{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}
+@media (max-width:900px){main{grid-template-columns:minmax(0,1fr);padding:12px}.side{position:static;max-height:none}header{padding:16px 12px}}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:center;margin-bottom:10px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--mute);margin-bottom:8px}
+ul.t{list-style:none;margin:0;padding:0}ul.t ul.t{margin-left:13px;padding-left:14px;border-left:1px solid var(--line2)}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;padding:2px 0}
+.fold{border:0;background:none;padding:0;width:24px;height:24px;font-size:12px;color:var(--mute);flex:none}
+.node{display:inline-flex;gap:8px;align-items:baseline;border:1px solid var(--line);border-radius:7px;padding:4px 10px;text-align:left;max-width:100%}
+.node b{font-weight:600}.node span{color:var(--mute);font-size:13px;overflow-wrap:anywhere}
+.node.data{background:var(--databg)}.node.data b{color:var(--data)}
+.node[aria-pressed=true]{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand)}
+.node.hit{background:var(--linkbg);border:1px dashed var(--link)}
+.chip{border:1px dashed var(--link);color:var(--link);background:none;border-radius:99px;font-size:12px;padding:1px 9px}
+.chip.broken{border-style:solid;color:var(--err);border-color:var(--err)}
+.tag{font-size:12px;font-weight:600;color:var(--ok)}
+.tabs{display:flex;gap:4px;margin-bottom:14px;border-bottom:1px solid var(--line)}
+.tabs button{border:0;border-radius:6px 6px 0 0;border-bottom:3px solid transparent;font-weight:600;color:var(--mute)}
+.tabs button[aria-selected=true]{color:var(--head);border-color:var(--brand)}
+.f{display:grid;grid-template-columns:minmax(90px,9.5em) minmax(0,1fr) auto auto;gap:6px;margin-top:6px;align-items:start}
+.f input,.f textarea,.f select,.in{width:100%;border:1px solid var(--line2);border-radius:6px;background:var(--card);padding:5px 8px;font-size:14px;min-width:0}
+.f .k{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}.f select{width:auto;padding:5px 4px;font-size:13px}
+.x{padding:5px 9px;font-size:13px}
+.grp{margin:4px 0 4px 10px;padding-left:12px;border-left:2px solid var(--line)}
+@media (max-width:520px){.f{grid-template-columns:minmax(0,1fr) auto auto}.f .v{grid-column:1/-1;grid-row:2}}
+.sec{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.msg{font-size:13px;color:var(--err);min-height:0}.good{color:var(--ok)}
+label.c{display:flex;gap:8px;align-items:flex-start;font-size:13.5px}label.c input{margin-top:4px}
+textarea{resize:vertical}#raw{height:58vh;font:12.5px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre;background:var(--code)}
+ol.ch{margin:10px 0 0;padding-left:22px}ol.ch li{margin:5px 0;overflow-wrap:anywhere}code{font:13px ui-monospace,Menlo,Consolas,monospace;background:var(--code);padding:1px 5px;border-radius:4px}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);width:min(34rem,calc(100vw - 24px));padding:22px}dialog::backdrop{background:rgba(0,13,26,.5)}
+dialog label{display:block;font-weight:600;font-size:14px;margin:12px 0 4px}
+</style>
+</head>
+<body>
+<header>
+<h1>Product JSON review</h1>
+<p class="mute">The structure another product receives when a Data Workbench product is plugged into it. The example is one page with two widgets in two sections, shortened from a real report. It shows the proposed layout, where every widget has a list of elements; today a widget with a single element has no such list.</p>
+<div class="steps mute"><span>1. Select a part in the tree.</span><span>2. Change, add, move or remove, and leave comments.</span><span>3. Press Send back and return the file.</span></div>
+<div class="bar"><button class="main" id="send">Send back</button><button id="undo" disabled>Undo</button><button id="open">Open a returned file</button><button id="reset">Start again</button><span class="mute" id="saved" role="status"></span><input type="file" id="file" accept=".html,.htm,.json,text/html,application/json" hidden></div>
+<p id="given" style="margin-top:10px;font-weight:600" hidden></p>
+<p class="msg" id="topmsg" role="alert"></p>
+</header>
+<main>
+<section class="card" aria-label="Structure">
+<div class="top"><h2>Structure</h2><div><button class="small" id="exp">Expand all</button> <button class="small" id="col">Collapse all</button></div></div>
+<div class="legend"><span>Indented under: is part of</span><span style="color:var(--link)">Dashed arrow: points to, by ID (click to follow)</span></div>
+<div id="tree"></div>
+</section>
+<section class="card side" aria-label="Selected part">
+<div class="tabs" role="tablist"><button role="tab" data-tab="details">Details</button><button role="tab" data-tab="json">JSON</button><button role="tab" data-tab="changes">Changes</button></div>
+<div id="panel" role="tabpanel"></div>
+</section>
+</main>
+<dialog id="dlg" aria-labelledby="dt"><h2 id="dt">Send back your review</h2>
+<p class="mute" style="margin-top:4px" id="dsum"></p>
+<label for="who">Your name</label><input class="in" id="who" autocomplete="name">
+<label for="all">Overall comment (optional)</label><textarea class="in" id="all" rows="3"></textarea>
+<p class="mute" style="margin-top:12px">The edited page is a copy of this page with your changes and comments in it. Send it back by email or chat to the person who shared this. If your email blocks HTML files, use the JSON file. Nothing is sent from this page itself.</p>
+<div class="bar"><button class="main" id="dl">Download edited page</button><button id="dj">Download as JSON</button><button id="cp">Copy as text</button><button id="cl">Close</button></div><p class="msg good" id="dmsg" role="status"></p></dialog>
+<script type="application/json" id="data">{"schema": "dataworkbench.product/1.0", "id": "rep_2f52d1fa14a3", "entity_type": "product", "version": 1, "status": "draft", "title": "Sri Lanka and Bhutan, 2019 to 2023", "settings": {"theme": {"name": "ocean", "mode": "light"}, "language": "en", "sources": [{"id": "data360", "name": "Data360"}], "start_page": "pag_b42c6a29d3d1", "data": "fixed"}, "routes": [{"id": "rte_2f52d1fa14a3", "entity_type": "route", "path": "/", "title": "Sri Lanka and Bhutan", "pages": [{"id": "pag_b42c6a29d3d1", "entity_type": "page", "path": "/introduction", "title": "Introduction", "sections": [{"id": "sec_3e8733896a3f", "entity_type": "section", "title": "Growth", "widgets": [{"id": "wid_0633defae1f3", "entity_type": "widget", "type": "live-combined", "title": "GDP growth", "size": "third", "frame": {"x": 0, "y": 307, "width": 304, "height": 279}, "source_line": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.", "elements": [{"id": "elm_386c00826bc9", "type": "chart", "content": {"chart_type": "line", "x": {"title": "Year"}, "y": {"title": "GDP (annual % growth)", "unit": "%"}, "series": [{"id": "ser_6dd668e685d4", "name": "Bhutan", "economy": "BTN", "points": [{"x": "2021", "y": 4.421367, "display": "4.42", "claim": "clm_0b173681023e"}, {"x": "2022", "y": 5.213868, "display": "5.21", "claim": "clm_8d95401c0f4f"}, {"x": "2023", "y": 4.632157, "display": "4.63", "claim": "clm_b348d4fd356f"}]}, {"id": "ser_d12acddee6cb", "name": "Sri Lanka", "economy": "LKA", "points": [{"x": "2021", "y": 4.207476, "display": "4.21", "claim": "clm_b3febf28dde4"}, {"x": "2022", "y": -7.349193, "display": "-7.35", "claim": "clm_7131694e13f0"}, {"x": "2023", "y": -2.02893, "display": "-2.03", "claim": "clm_c7d4c5a37134"}]}]}}, {"id": "elm_c6df4069e144", "type": "kpi", "content": {"items": [{"label": "Bhutan, 2023", "period": "2023", "unit": "%", "display": "4.63", "claim": "clm_b348d4fd356f"}, {"label": "Sri Lanka, 2023", "period": "2023", "unit": "%", "display": "-2.03", "claim": "clm_c7d4c5a37134"}]}}], "computations": [{"id": "cmp_e892b60cc685", "type": "computation", "operation": "growth", "element_id": "elm_386c00826bc9", "across": "periods", "unit": {"code": "PP", "name": "Percentage points"}, "method": "The value less the value a year before, in percentage points.", "inputs": ["clm_0b173681023e", "clm_8d95401c0f4f", "clm_b348d4fd356f", "clm_b3febf28dde4", "clm_7131694e13f0", "clm_c7d4c5a37134"], "series": [{"id": "ser_e88c200fbeb5", "name": "Bhutan", "economy": {"code": "BTN", "name": "Bhutan"}, "points": [{"period": "2022", "value": 0.792501, "display": "0.79", "claim": "clm_cd17844bd8a2"}, {"period": "2023", "value": -0.581711, "display": "-0.58", "claim": "clm_4a1811cb33d8"}]}, {"id": "ser_a7d5583e0119", "name": "Sri Lanka", "economy": {"code": "LKA", "name": "Sri Lanka"}, "points": [{"period": "2022", "value": -11.556669, "display": "-11.56", "claim": "clm_8694f15aee8a"}, {"period": "2023", "value": 5.320263, "display": "5.32", "claim": "clm_d7d438b7f33d"}]}]}]}]}, {"id": "sec_6b5dcdbd124b", "entity_type": "section", "title": "Prices", "widgets": [{"id": "wid_f020229b7923", "entity_type": "widget", "type": "chart", "title": "Inflation", "size": "third", "frame": {"x": 328, "y": 0, "width": 304, "height": 260}, "source_line": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.", "elements": [{"id": "elm_f020229b7923", "type": "chart", "content": {"chart_type": "line", "x": {"title": "Year"}, "y": {"title": "Inflation, GDP deflator (annual % growth)", "unit": "%"}, "series": [{"id": "ser_2b4a1d37a700", "name": "Bhutan", "economy": "BTN", "points": [{"x": "2021", "y": 7.628013, "display": "7.63", "claim": "clm_7a4eb81feda8"}, {"x": "2022", "y": 5.794855, "display": "5.79", "claim": "clm_ac42d4ef6724"}, {"x": "2023", "y": 4.403594, "display": "4.40", "claim": "clm_88a711ab5c54"}]}, {"id": "ser_351be8e1e9f7", "name": "Sri Lanka", "economy": "LKA", "points": [{"x": "2021", "y": 8.021092, "display": "8.02", "claim": "clm_e1dfa6a68845"}, {"x": "2022", "y": 47.463885, "display": "47.46", "claim": "clm_4c778ac798b0"}, {"x": "2023", "y": 16.815074, "display": "16.82", "claim": "clm_d4d377a76319"}]}]}}], "computations": []}]}]}]}]}</script>
+<script type="application/json" id="review">null</script>
+<script>
+"use strict";
+// The page as it was opened, before anything is drawn: a review is this page with the edits put in it.
+const CLEAN=document.documentElement.cloneNode(true),GIVEN=JSON.parse(document.getElementById("review").textContent);
+const $=id=>document.getElementById(id);
+const h=(tag,props={},...kids)=>{const e=document.createElement(tag);for(const[k,v]of Object.entries(props)){if(v===undefined||v===null||v===false)continue;if(k.startsWith("on"))e.addEventListener(k.slice(2),v);else if(k==="value")e.value=v;else if(k==="checked")e.checked=v;else e.setAttribute(k,v===true?"":v)}for(const c of kids.flat())if(c!==null&&c!==undefined&&c!==false)e.append(c);return e};
+const KEY="product-json-review/1"+(GIVEN?"/"+GIVEN.review_id:""),FORMAT="dataworkbench.product-review/1";
+const NAMES={routes:"Route",pages:"Page",sections:"Section",widgets:"Widget",elements:"Element",computations:"Calculation",series:"Series",points:"Point",sources:"Source",items:"Figure",settings:"Settings"};
+const DATA=new Set(["elements","computations","series","points","items"]);
+const LINKS=new Set(["start_page","element_id","inputs"]);
+let n=0;
+const build=(v,key)=>{const x={u:"u"+(++n),key};if(Array.isArray(v)){x.t="array";x.kids=v.map(i=>build(i,null))}else if(v&&typeof v==="object"){x.t="object";x.kids=Object.entries(v).map(([k,i])=>build(i,k))}else{x.t="value";x.v=v}return x};
+const plain=x=>x.t==="array"?x.kids.map(plain):x.t==="object"?Object.fromEntries(x.kids.map(k=>[k.key,plain(k)])):x.v;
+const ORIGINAL=build(JSON.parse($("data").textContent),null),FIRST=JSON.stringify(ORIGINAL);
+const START=n;
+let S={root:JSON.parse(FIRST),notes:{},who:"",all:"",n};
+let sel=ORIGINAL.u,tab="details",same=true,undo=[],closed=new Set(),hits=new Set(),rawDraft=null;
+const walk=(x,f,p=null)=>{f(x,p);(x.kids||[]).forEach(k=>walk(k,f,x))};
+const maps=root=>{const by=new Map,up=new Map;walk(root,(x,p)=>{by.set(x.u,x);up.set(x.u,p)});return{by,up}};
+let M=maps(S.root);
+const child=(x,k)=>x.kids&&x.kids.find(c=>c.key===k);
+const val=(x,k)=>{const c=child(x,k);return c&&c.t==="value"?c.v:undefined};
+const groups=a=>a.t==="array"&&(a.kids.length?a.kids[0].t==="object":a.of==="object"||a.key in NAMES);
+const treeKids=x=>(x.kids||[]).flatMap(c=>groups(c)?c.kids:c.t==="object"?(M0(x)?[c]:treeKids(c)):[]);
+const M0=x=>x.key===null&&child(x,"schema")!==undefined;
+const isRoot=(x,m=M)=>m.up.get(x.u)===null;
+const type=(x,m=M)=>{const p=m.up.get(x.u);if(!p)return"Product";const k=p.t==="array"?p.key:x.key;return NAMES[k]||(k||"Item").replace(/_/g," ").replace(/^./,c=>c.toUpperCase())};
+const name=x=>{const pt=val(x,"x")??val(x,"period");if(val(x,"display")!==undefined&&pt!==undefined)return`${val(x,"label")??pt}: ${val(x,"display")}`;for(const k of["title","name","label","operation","type","path","id"]){const v=val(x,k);if(v!==undefined&&v!==null&&v!=="")return String(v)}return""};
+const kind=(x,m=M)=>{const p=m.up.get(x.u);return!p?"":p.t==="array"?kind(p,m)+"[]":kind(p,m)+"."+x.key};
+const holder=(x,m=M)=>{let p=x;while(p&&!(m.up.get(p.u)===null||m.up.get(p.u).t==="array"&&p.t==="object"||m.up.get(p.u)&&m.up.get(m.up.get(p.u).u)===null&&isRoot(m.up.get(p.u),m)&&p.t==="object"))p=m.up.get(p.u);return p||x};
+const inside=(x,m)=>{const o=holder(x,m),keys=[];let p=x;while(p&&p.u!==o.u){if(p.key)keys.unshift(p.key);p=m.up.get(p.u)}return keys.join(".")};
+const say=(x,m)=>{const nm=name(x);return type(x,m)+(nm&&!isRoot(x,m)?` “${nm}”`:"")};
+const ids=()=>{const out=new Map;walk(S.root,x=>{if(x.t!=="object")return;for(const k of["id","claim"]){const v=val(x,k);if(typeof v==="string"&&v&&!out.has(v))out.set(v,x)}});return out};
+const linksOf=(x,all)=>{const out=[];const look=o=>(o.kids||[]).forEach(c=>{if(groups(c))return;if(c.t==="object"&&!isRoot(x))return look(c);const vs=c.t==="value"?[c.v]:c.t==="array"?c.kids.map(k=>k.v):null;if(!vs||c.key==="id"||c.key==="claim")return;const found=vs.map(v=>typeof v==="string"?all.get(v):undefined);const t=found.filter(Boolean).filter(f=>f.u!==x.u);if(t.length||LINKS.has(c.key)&&vs.some(v=>v))out.push({key:c.key,to:t,broken:vs.filter((v,i)=>v&&!found[i]).length})});look(x);return out};
+const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));$("saved").textContent=changes().length||Object.keys(S.notes).length?"Saved in this browser":""}catch{}};
+const mark=()=>{undo.push(JSON.stringify(S));if(undo.length>100)undo.shift();$("undo").disabled=false};
+const fresh=()=>{M=maps(S.root);if(!M.by.has(sel))sel=S.root.u};
+const act=f=>{mark();n=S.n;f();S.n=n;rawDraft=null;fresh();draw()};
+const live=()=>{rawDraft=null;fresh();drawTree();counts();keep()};
+
+const jsonType=x=>x.t==="array"?"list":x.t==="object"?"group":x.v===null?"empty":typeof x.v==="number"?"number":typeof x.v==="boolean"?"true or false":"text";
+const show=x=>JSON.stringify(plain(x));
+function changes(){
+ const A=maps(ORIGINAL),B=maps(S.root),raw=[];
+ const add=(op,x,m,more)=>raw.push({op,x,m,...more});
+ for(const[u,x]of A.by){const y=B.by.get(u);
+  if(!y){if(B.by.has(A.up.get(u)?.u))add("removed",x,A,{});continue}
+  if(x.key!==y.key)add("renamed",x,A,{from:x.key,to:y.key});
+  const p=A.up.get(u),q=B.up.get(u);if(p&&q&&p.u!==q.u)add("moved",y,B,{from:say(holder(p,A),A),to:say(holder(q,B),B)});
+  if(x.t==="value"&&y.t==="value"){if(x.v!==y.v||typeof x.v!==typeof y.v)add("changed",x,A,{from:x.v,to:y.v})}
+  else if(x.t!==y.t)add("changed",x,A,{from:plain(x),to:plain(y)});
+  else if(x.t==="array"&&!groups(x)&&!groups(y)){if(show(x)!==show(y))add("changed",x,A,{from:plain(x),to:plain(y)})}
+  else if(x.t==="array"){const a=x.kids.map(k=>k.u).filter(k=>y.kids.some(c=>c.u===k)),b=y.kids.map(k=>k.u).filter(k=>a.includes(k));if(a.join()!==b.join())add("reordered",y,B,{})}}
+ for(const[u,y]of B.by)if(!A.by.has(u)&&(A.by.has(B.up.get(u)?.u)))add("added",y,B,{value:plain(y)});
+ const out=new Map;
+ for(const r of raw){const p=r.m.up.get(r.x.u);if(p&&p.t==="array"&&r.x.t==="value")continue;
+  const own=holder(r.x,r.m),field=own.u===r.x.u?"":inside(r.x,r.m);const g=field&&["renamed","added","removed"].includes(r.op);
+  const k=g?[r.op,kind(r.x,r.m),r.to??""].join("|"):r.op+r.x.u;
+  if(out.has(k)){out.get(k).count++;continue}
+  out.set(k,{op:r.op,path:kind(r.x,r.m).replace(/^\./,"")||"(product)",part:g?type(own,r.m):say(own,r.m),field,from:r.from,to:r.to,value:r.value,count:1,u:M.by.has(r.x.u)?holder(r.x,r.m).u:null})}
+ return[...out.values()]}
+const line=c=>{const n=c.count>1?` (${c.count} places)`:"",j=v=>v===undefined?"":JSON.stringify(v).slice(0,140),f=c.field;
+ return c.op==="renamed"?`${c.part}: field “${f}” renamed to “${c.to}”${n}`:c.op==="removed"?(f?`${c.part}: field “${f}” removed${n}`:`${c.part} removed`):c.op==="added"?(f?`${c.part}: field “${f}” added, for example ${j(c.value)}${n}`:`${c.part} added`):c.op==="moved"?`${c.part} moved from ${c.from} to ${c.to}`:c.op==="reordered"?`${c.part}: order of “${f}” changed`:`${c.part}: “${f}” changed from ${j(c.from)} to ${j(c.to)}`};
+const noteList=()=>Object.entries(S.notes).filter(([u,t])=>t.trim()&&M.by.has(u)).map(([u,t])=>({part:say(M.by.get(u),M),path:kind(M.by.get(u)).replace(/^\./,"")||"(product)",id:val(M.by.get(u),"id")??null,comment:t.trim()}));
+
+const go=u=>{let p=M.up.get(u);while(p){closed.delete(p.u);p=M.up.get(p.u)}sel=u;tab="details"};
+const follow=l=>{hits=new Set(l.to.map(t=>t.u));for(const t of l.to){let p=M.up.get(t.u);while(p){closed.delete(p.u);p=M.up.get(p.u)}}drawTree();const e=document.querySelector(".hit");if(e)e.scrollIntoView({block:"nearest"})};
+function drawTree(){
+ const all=ids(),A=maps(ORIGINAL),changed=new Set(changes().map(c=>c.u));
+ const item=x=>{const kids=treeKids(x),shut=closed.has(x.u),p=M.up.get(x.u),t=type(x),isNew=!A.by.has(x.u);
+  return h("li",{},h("div",{class:"row"},
+   kids.length?h("button",{class:"fold","aria-label":(shut?"Expand ":"Collapse ")+say(x,M),"aria-expanded":String(!shut),onclick:()=>{shut?closed.delete(x.u):closed.add(x.u);drawTree()}},shut?"▶":"▼"):h("span",{style:"width:24px;flex:none"}),
+   h("button",{class:"node"+(p&&DATA.has(p.key)?" data":"")+(hits.has(x.u)?" hit":""),"aria-pressed":String(sel===x.u),"data-u":x.u,onclick:()=>{sel=x.u;hits=new Set;tab="details";draw()}},h("b",{},t),h("span",{},name(x)+(t==="Page"&&val(x,"path")&&name(x)!==val(x,"path")?"  "+val(x,"path"):""))),
+   linksOf(x,all).map(l=>l.broken?h("button",{class:"chip broken",title:"No part has this ID",onclick:()=>{go(x.u);draw()}},`${l.key} → ${l.broken} missing`):h("button",{class:"chip",onclick:()=>follow(l)},`${l.key} → ${l.to.length===1?say(l.to[0],M):l.to.length+" "+type(l.to[0]).toLowerCase()+"s"}`)),
+   (isNew||changed.has(x.u))&&h("span",{class:"tag"},isNew?"new":"edited"),S.notes[x.u]?.trim()&&h("span",{class:"tag"},"comment")),
+   kids.length&&!shut?h("ul",{class:"t"},kids.map(item)):null)};
+ const y=document.activeElement?.dataset?.u;$("tree").replaceChildren(h("ul",{class:"t"},item(S.root)));if(y)document.querySelector(`.node[data-u="${y}"]`)?.focus({preventScroll:true})}
+
+const peers=x=>{const k=kind(x);const out=[];walk(S.root,y=>{if(kind(y)===k)out.push(y)});return out};
+const team=x=>same?peers(x):[x];
+const once=e=>{let done=false;e.addEventListener("focus",()=>{done=false});return()=>{if(!done){mark();done=true}}};
+const parentPeers=o=>same?peers(o):[o];
+function keyBox(x,err){const p=M.up.get(x.u);const group=team(x).map(u=>u);const e=h("input",{class:"k",value:x.key,"aria-label":"Field name "+x.key,spellcheck:"false"});const first=once(e);
+ e.addEventListener("input",()=>{const k=e.value.trim();const bad=!k?"A field needs a name.":group.some(g=>M.up.get(g.u)?.kids.some(c=>c.u!==g.u&&c.key===k))?"Another field here has that name.":"";err.textContent=bad;if(bad)return;first();group.forEach(g=>g.key=k);live()});e.addEventListener("blur",()=>{if(err.textContent){e.value=x.key;err.textContent=""}});return e}
+const parse=(s,t)=>t==="number"?(s.trim()!==""&&isFinite(Number(s))?Number(s):undefined):s;
+function valBox(x,err){
+ if(x.t==="array"){const nums=x.kids.length>0&&x.kids.every(k=>typeof k.v==="number"),e=h("textarea",{class:"v",rows:Math.min(6,Math.max(2,x.kids.length)),"aria-label":x.key+", one value per line",title:"One value per line"},x.kids.map(k=>String(k.v)).join("\n"));const first=once(e);
+  e.addEventListener("input",()=>{const v=e.value.split("\n").map(s=>s.trim()).filter(Boolean).map(s=>nums?parse(s,"number"):s);if(v.includes(undefined)){err.textContent="These are numbers, one per line.";return}err.textContent="";first();n=S.n;x.kids=v.map(i=>build(i,null));S.n=n;live()});return e}
+ if(x.v===null)return h("span",{class:"mute v",style:"padding-top:5px"},"empty (null)");
+ if(typeof x.v==="boolean")return h("select",{class:"v","aria-label":x.key,onchange:e=>{act(()=>{x.v=e.target.value==="true"})}},["true","false"].map(o=>h("option",{value:o,selected:String(x.v)===o},o)));
+ const num=typeof x.v==="number",long=!num&&x.v.length>60,e=h(long?"textarea":"input",{class:"v","aria-label":x.key,rows:long?3:null,inputmode:num?"decimal":null});e.value=String(x.v);const first=once(e);
+ e.addEventListener("input",()=>{const v=parse(e.value,num?"number":"text");if(v===undefined){err.textContent="This is a number. Change its type to use text.";return}err.textContent="";first();x.v=v;live()});return e}
+const TYPES=["text","number","true or false","empty","list","group","list of groups"];
+const blank=t=>t==="text"?"":t==="number"?0:t==="true or false"?true:t==="empty"?null:t==="list"||t==="list of groups"?[]:{};
+function retype(x,t){const o=x.t==="value"?x.v:null;let v=blank(t);if(t==="text"&&o!==null)v=String(o);if(t==="number"&&isFinite(Number(o))&&o!==null)v=Number(o);const b=build(v,x.key);delete x.v;delete x.kids;delete x.of;x.t=b.t;if("v"in b)x.v=b.v;if(b.kids)x.kids=b.kids;if(t==="list of groups")x.of="object"}
+function sample(a){let s=a.kids[0];if(!s){const k=kind(a);walk(S.root,y=>{if(!s&&y.t==="array"&&y.kids.length&&(kind(y)===k||y.key===a.key))s=y.kids[0]})}
+ const strip=(x)=>{if(x.t==="value")return x.key==="id"&&typeof x.v==="string"?x.v.split("_")[0]+"_new"+(++n):x.key==="entity_type"||x.key==="type"?x.v:typeof x.v==="string"?"":typeof x.v==="number"?0:x.v;return x.t==="array"?[]:Object.fromEntries(x.kids.map(k=>[k.key,strip(k)]))};
+ const v=s?strip(s):{id:"new"+(++n)};const b=build(v,null);const nm=child(b,"title")||child(b,"name");if(nm)nm.v="New "+(NAMES[a.key]||"item").toLowerCase();walk(b,y=>{if(s)y.t==="array"&&walk(s,z=>{if(z.key===y.key&&z.t==="array"&&groups(z))y.of="object"})});return b}
+const addItem=a=>act(()=>{const b=sample(a);a.kids.push(b);sel=b.u;closed.delete(holder(a).u);M=maps(S.root);go(b.u)});
+function fields(o){
+ return o.kids.map(c=>{const err=h("p",{class:"msg",role:"alert"});
+  const del=h("button",{class:"x bad","aria-label":"Remove field "+c.key,title:"Remove field",onclick:()=>act(()=>team(c).forEach(g=>{const p=M.up.get(g.u);p.kids=p.kids.filter(k=>k.u!==g.u)}))},"✕");
+  const sub=c.t==="object"&&!isRoot(o),t=groups(c)?"list of groups":jsonType(c);
+  const mid=groups(c)?h("div",{class:"v",style:"display:flex;flex-wrap:wrap;gap:6px;align-items:center"},h("span",{class:"mute"},`${c.kids.length} ${c.kids.length===1?"item":"items"}`),h("button",{class:"small",onclick:()=>addItem(c)},"Add "+(NAMES[c.key]||"item").toLowerCase())):c.t==="object"?(sub?h("span",{class:"mute v",style:"padding-top:5px"},"group, below"):h("button",{class:"small v",onclick:()=>{go(c.u);draw()}},"Open "+type(c).toLowerCase())):valBox(c,err);
+  const ty=h("select",{"aria-label":"Type of "+c.key,onchange:e=>{const t=e.target.value;act(()=>team(c).forEach(g=>retype(g,t)))}},TYPES.map(o=>h("option",{selected:o===t},o)));
+  return h("div",{},h("div",{class:"f"},keyBox(c,err),mid,ty,del),err,sub?h("div",{class:"grp"},fields(c),adder(c)):null)})}
+function adder(o){const k=h("input",{class:"k in",style:"width:11em",placeholder:"new_field","aria-label":"Name of the new field",spellcheck:"false"}),t=h("select",{class:"in",style:"width:auto","aria-label":"Type of the new field"},TYPES.map(x=>h("option",{},x))),err=h("p",{class:"msg",role:"alert"});
+ const add=()=>{const v=k.value.trim();const all=parentPeers(o).filter(p=>p.t==="object");if(!v){err.textContent="Give the field a name first.";k.focus();return}if(all.some(p=>child(p,v))){err.textContent="There is already a field with that name.";k.focus();return}act(()=>all.forEach(p=>{const b=build(blank(t.value),v);if(t.value==="list of groups")b.of="object";p.kids.push(b)}))};
+ k.addEventListener("input",()=>err.textContent="");k.addEventListener("keydown",e=>{if(e.key==="Enter")add()});return h("div",{style:"margin-top:8px"},h("div",{style:"display:flex;flex-wrap:wrap;gap:6px"},k,t,h("button",{class:"small",onclick:add},"Add field")),err)}
+function details(){
+ const x=M.by.get(sel),p=M.up.get(x.u),t=type(x),kindN=peers(x).length,out=[];
+ const trail=[];let q=p;while(q){if(q.t==="object"&&(holder(q).u===q.u))trail.unshift(q);q=M.up.get(q.u)}
+ out.push(h("p",{class:"mute"},trail.map((a,i)=>[i?" › ":"",type(a)]).flat().concat(trail.length?" ›":"").join("")),h("h2",{},t+(name(x)?": "+name(x):"")));
+ if(p&&p.t==="array"){const i=p.kids.indexOf(x),swap=d=>act(()=>{p.kids.splice(i,1);p.kids.splice(i+d,0,x)});
+  const homes=[];walk(S.root,y=>{if(y.t==="array"&&y.key===p.key&&y.u!==p.u){let a=y,ok=true;while(a){if(a.u===x.u)ok=false;a=M.up.get(a.u)}if(ok)homes.push(y)}});
+  out.push(h("div",{class:"bar"},h("button",{class:"small",disabled:i===0,onclick:()=>swap(-1)},"Move up"),h("button",{class:"small",disabled:i===p.kids.length-1,onclick:()=>swap(1)},"Move down"),
+   homes.length?h("select",{class:"small in",style:"width:auto","aria-label":"Move to",onchange:e=>{const to=M.by.get(e.target.value);if(to)act(()=>{p.kids=p.kids.filter(k=>k.u!==x.u);if(!p.kids.length)p.of="object";to.kids.push(x);M=maps(S.root);go(x.u)})}},h("option",{value:""},"Move to…"),homes.map(a=>h("option",{value:a.u},say(holder(a),M)))):null,
+   h("button",{class:"small bad",onclick:()=>act(()=>{p.kids=p.kids.filter(k=>k.u!==x.u);if(!p.kids.length)p.of="object";sel=holder(p).u})},"Remove "+t.toLowerCase())))}
+ out.push(h("div",{class:"sec"},h("h3",{},"Fields"),h("p",{class:"mute"},"Name, value and type of each field."),
+  kindN>1?h("label",{class:"c",style:"margin-top:8px"},h("input",{type:"checkbox",checked:same,onchange:e=>{same=e.target.checked;drawPanel()}}),`Renaming, adding, removing and changing a type applies to all ${kindN} parts of this kind. Values change only here.`):null,
+  h("div",{style:"margin-top:8px"},fields(x)),adder(x)));
+ const note=h("textarea",{class:"in",rows:3,id:"note",placeholder:"What should change here, and why?"},S.notes[x.u]||"");const first=once(note);note.addEventListener("input",()=>{first();if(note.value)S.notes[x.u]=note.value;else delete S.notes[x.u];live()});
+ out.push(h("div",{class:"sec"},h("label",{for:"note"},h("h3",{},`Comment on this ${t.toLowerCase()}`)),h("div",{style:"margin-top:6px"},note)));return out}
+function merge(o,v,key){const b=build(v,key);if(!o||o.t!==b.t){if(o&&(!M.up.get(o.u)||key!==null&&o.key===key))b.u=o.u;return b}b.u=o.u;if(o.of)b.of=o.of;if(b.t==="value")return b;
+ if(b.t==="object")b.kids=Object.entries(v).map(([k,i])=>merge(child(o,k),i,k));
+ else{const left=[...o.kids],pick=(i,at)=>{const id=i&&typeof i==="object"?i.id??i.claim:undefined;let f=-1;if(id!==undefined)f=left.findIndex(k=>k&&(val(k,"id")??val(k,"claim"))===id);else if(!i||typeof i!=="object"||i.id===undefined)f=left.indexOf(o.kids[at]);return f<0?undefined:left.splice(f,1)[0]};b.kids=v.map((i,at)=>merge(pick(i,at),i,null))}return b}
+function raw(){const e=h("textarea",{class:"in",id:"raw","aria-label":"JSON",spellcheck:"false",wrap:"off"});e.value=rawDraft??JSON.stringify(plain(S.root),null,2);const err=h("p",{class:"msg",role:"alert"}),b=h("button",{class:"main small",disabled:rawDraft===null},"Apply");
+ e.addEventListener("input",()=>{rawDraft=e.value;b.disabled=false;err.textContent=""});
+ b.addEventListener("click",()=>{let v;try{v=JSON.parse(e.value)}catch(x){err.textContent="Not applied: this is not valid JSON. "+x.message;return}if(!v||typeof v!=="object"||Array.isArray(v)){err.textContent="Not applied: the JSON must be one product, inside { }.";return}act(()=>{S.root=merge(S.root,v,null)})});
+ return[h("p",{class:"mute",style:"margin-bottom:8px"},"The whole product, always up to date with the tree. You can also edit it here and press Apply."),e,h("div",{class:"bar"},b,h("button",{class:"small",onclick:ev=>copy(e.value).then(ok=>{ev.target.textContent=ok?"Copied":"Select the text and copy it"})},"Copy JSON")),err]}
+function changeTab(){const c=changes(),ns=noteList();return[h("h2",{},"Changes"),c.length?h("ol",{class:"ch"},c.map(i=>h("li",{},line(i)," ",i.u&&M.by.has(i.u)?h("button",{class:"small",onclick:()=>{go(i.u);draw()}},"Show"):null))):h("p",{class:"mute"},"Nothing has been changed yet."),h("div",{class:"sec"},h("h2",{},"Comments"),ns.length||S.all.trim()?h("ol",{class:"ch"},ns.map(i=>h("li",{},h("b",{},i.part+": "),i.comment)),S.all.trim()?h("li",{},h("b",{},"Overall: "),S.all):null):h("p",{class:"mute"},"No comments yet."))]}
+function counts(){const c=changes().length+noteList().length;document.querySelector('[data-tab="changes"]').textContent=c?`Changes (${c})`:"Changes"}
+function drawPanel(){document.querySelectorAll("[data-tab]").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===tab)));$("panel").replaceChildren(...(tab==="details"?details():tab==="json"?raw():changeTab()));counts()}
+function draw(){drawTree();drawPanel();$("undo").disabled=!undo.length;keep()}
+async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch{const a=h("textarea",{style:"position:fixed;opacity:0"});a.value=t;($("dlg").open?$("dlg"):document.body).append(a);a.select();let ok=false;try{ok=document.execCommand("copy")}catch{}a.remove();return ok}}
+const review=()=>({review_format:FORMAT,review_id:Date.now().toString(36),reviewer:S.who.trim()||null,date:new Date().toLocaleDateString("en-CA"),overall_comment:S.all.trim()||null,changes:changes().map(({u,...c})=>({summary:line(c),...c})),comments:noteList(),product:plain(S.root),page_state:S});
+document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{tab=b.dataset.tab;drawPanel()}));
+$("undo").onclick=()=>{const s=undo.pop();if(!s)return;S=JSON.parse(s);rawDraft=null;fresh();draw()};
+$("exp").onclick=()=>{closed.clear();drawTree()};$("col").onclick=()=>{walk(S.root,x=>{if(!isRoot(x)&&treeKids(x).length)closed.add(x.u)});drawTree()};
+$("reset").onclick=()=>{if(!confirm("Remove all changes and comments, and start from the original? Undo brings them back."))return;act(()=>{S={root:JSON.parse(FIRST),notes:{},who:S.who,all:"",n:START};n=START});};
+$("send").onclick=()=>{const c=changes().length,k=noteList().length;$("dsum").textContent=`${c} ${c===1?"change":"changes"} and ${k} ${k===1?"comment":"comments"}${rawDraft!==null?". The JSON tab has an edit that is not applied, so it is not included.":"."}`;$("who").value=S.who;$("all").value=S.all;$("dmsg").textContent="";$("dlg").showModal()};
+$("who").oninput=e=>{S.who=e.target.value;keep()};$("all").oninput=e=>{S.all=e.target.value;keep()};$("cl").onclick=()=>$("dlg").close();
+const save=(text,type,ext)=>{const a=h("a",{href:URL.createObjectURL(new Blob([text],{type})),download:`product-json-review${S.who.trim()?"-"+S.who.trim().toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"-"):"-edited"}.${ext}`});a.click();$("dmsg").textContent=`Downloaded ${a.download}. Send that file back.`};
+const page=()=>{const c=CLEAN.cloneNode(true);c.querySelector("#review").textContent=JSON.stringify(review()).replace(/</g,"\\u003c");return"<!DOCTYPE html>\n"+c.outerHTML};
+$("dl").onclick=()=>save(page(),"text/html;charset=utf-8","html");
+$("dj").onclick=()=>save(JSON.stringify(review(),null,2),"application/json","json");
+$("cp").onclick=async()=>{const r=review(),t=[`Product JSON review${r.reviewer?" by "+r.reviewer:""}, ${r.date}`,r.overall_comment,"","Changes:",...(r.changes.length?r.changes.map((c,i)=>`${i+1}. ${c.summary}`):["None"]),"","Comments:",...(r.comments.length?r.comments.map(c=>`- ${c.part}: ${c.comment}`):["None"]),"","JSON:",JSON.stringify(r.product,null,2)].filter(x=>x!==null).join("\n");$("dmsg").textContent=await copy(t)?"Copied. Paste it into an email or chat.":"Copying was blocked. Use the file instead."};
+$("open").onclick=()=>$("file").click();
+$("file").onchange=async e=>{const f=e.target.files[0];e.target.value="";if(!f)return;$("topmsg").textContent="";try{const t=await f.text(),v=JSON.parse(/^\s*</.test(t)?new DOMParser().parseFromString(t,"text/html").getElementById("review").textContent:t);if(v?.review_format===FORMAT&&v.page_state?.root?.kids){mark();S={notes:{},who:"",all:"",...v.page_state};maps(S.root)}else if(v&&typeof v==="object"&&!Array.isArray(v)&&"schema"in v){mark();n=S.n;const m=merge(S.root,v,null);S.root=m;S.n=n}else throw 0;rawDraft=null;tab="changes";sel=S.root.u;fresh();draw()}catch{$("topmsg").textContent="That file could not be opened. Choose the review file that was downloaded from this page."}};
+const quiet=()=>walk(S.root,x=>{const p=M.up.get(x.u);if(p&&p.key==="series")closed.add(x.u)});
+if(GIVEN?.page_state?.root?.kids){S=GIVEN.page_state;M=maps(S.root);tab="changes";const c=GIVEN.changes.length,k=GIVEN.comments.length+(GIVEN.overall_comment?1:0);$("given").hidden=false;$("given").textContent=`Edited copy${GIVEN.reviewer?" by "+GIVEN.reviewer:""}, ${GIVEN.date}: ${c} ${c===1?"change":"changes"} and ${k} ${k===1?"comment":"comments"}.`}
+try{const s=JSON.parse(localStorage.getItem(KEY)||"null");if(s?.root?.kids){S=s;M=maps(S.root)}}catch{}
+fresh();quiet();draw();
+</script>
+</body>
+</html>

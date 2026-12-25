@@ -1,0 +1,1676 @@
+{
+  "schema": "dataworkbench.product/1.0",
+  "id": "rep_2f52d1fa14a3",
+  "entity_type": "product",
+  "version": 1,
+  "status": "draft",
+  "query": "Prepare a profile of Sri Lanka and Bhutan from 2019 to 2023, covering GDP growth and inflation.",
+  "title": "Prepare a profile of Sri Lanka and Bhutan from 2019 to 2023, covering GDP growth and inflation.",
+  "layout_mode": "multi",
+  "orientation": "portrait",
+  "settings": {
+    "theme": {
+      "name": "ocean",
+      "mode": "light"
+    },
+    "language": "en",
+    "sources": [
+      {
+        "id": "data360",
+        "name": "Data360"
+      }
+    ],
+    "start_page": "pag_b42c6a29d3d1",
+    "data": "fixed"
+  },
+  "counts": {
+    "routes": 1,
+    "pages": 2,
+    "sections": 6,
+    "widgets": 8
+  },
+  "routes": [
+    {
+      "id": "rte_2f52d1fa14a3",
+      "entity_type": "route",
+      "path": "/",
+      "title": "Prepare a profile of Sri Lanka and Bhutan from 2019 to 2023, covering GDP growth and inflation.",
+      "pages": [
+        {
+          "id": "pag_b42c6a29d3d1",
+          "entity_type": "page",
+          "index": 1,
+          "path": "/introduction",
+          "title": "Page 1",
+          "sections": [
+            {
+              "id": "sec_b42c6a29d3d1",
+              "entity_type": "section",
+              "index": 1,
+              "title": "Section 1",
+              "widgets": [
+                {
+                  "id": "wid_b42c6a29d3d1",
+                  "entity_type": "widget",
+                  "widget_id": "narrative",
+                  "widget_instance_id": "narrative-01",
+                  "type": "narrative",
+                  "visual": "text",
+                  "template": null,
+                  "legend": null,
+                  "title": "Introduction",
+                  "description": "",
+                  "citation": "",
+                  "size": "full",
+                  "frame": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 112
+                  },
+                  "hidden": true,
+                  "proposed": false,
+                  "content": {
+                    "type": "narrative",
+                    "api": {
+                      "id": "wid_b42c6a29d3d1",
+                      "type": "narrative",
+                      "title": "Introduction",
+                      "state": "hidden",
+                      "width": "full",
+                      "row_version": 2,
+                      "schema_version": 1,
+                      "source_line": null,
+                      "verified": {
+                        "n": 0,
+                        "m": 0
+                      },
+                      "failure": null,
+                      "plan": null,
+                      "content": {
+                        "blocks": [
+                          {
+                            "type": "paragraph",
+                            "children": [
+                              {
+                                "text": "This report covers Inflation, GDP deflator (annual % growth), GDP (annual % growth) and GNI (constant LCU) for Bhutan and Sri Lanka from 2019 to 2023. Its intended readers are: Development partners."
+                              }
+                            ]
+                          },
+                          {
+                            "type": "paragraph",
+                            "children": [
+                              {
+                                "text": "It is set out in these parts: Overview; GDP growth and inflation; GDP, inflation and GNI; Conclusion."
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      "insight": null,
+                      "proposal": null,
+                      "layout": {
+                        "height_px": 112
+                      },
+                      "section": {
+                        "id": "introduction",
+                        "title": "Introduction",
+                        "about": null,
+                        "covers": "Explain the report’s purpose, the two countries, the 2019‑2023 timeframe, and the structure covering GDP growth, inflation, and GNI for development partners.",
+                        "from": [
+                          "wid_0633defae1f3",
+                          "wid_c101ddea8dc9",
+                          "wid_f020229b7923",
+                          "wid_21cc0047951c",
+                          "wid_6b5dcdbd124b"
+                        ]
+                      }
+                    }
+                  },
+                  "anatomy": {
+                    "version_id": null,
+                    "context_id": null,
+                    "query_ids": [],
+                    "authorship": "user-authored",
+                    "created_by": null,
+                    "created_at": null,
+                    "verified_by": null,
+                    "last_refreshed_at": null,
+                    "data_version": null,
+                    "classification": null,
+                    "route": null,
+                    "quality_score": null,
+                    "tags": {
+                      "topics": [],
+                      "economies": [],
+                      "indicators": []
+                    },
+                    "analytics": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "sec_3e8733896a3f",
+              "entity_type": "section",
+              "index": 2,
+              "title": "Section 2",
+              "widgets": [
+                {
+                  "id": "wid_3e8733896a3f",
+                  "entity_type": "widget",
+                  "widget_id": "narrative",
+                  "widget_instance_id": "narrative-02",
+                  "type": "narrative",
+                  "visual": "text",
+                  "template": null,
+                  "legend": null,
+                  "title": "Overview",
+                  "description": "",
+                  "citation": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+                  "size": "full",
+                  "frame": {
+                    "x": 0,
+                    "y": 136,
+                    "width": 960,
+                    "height": 145
+                  },
+                  "hidden": true,
+                  "proposed": false,
+                  "content": {
+                    "type": "narrative",
+                    "api": {
+                      "id": "wid_3e8733896a3f",
+                      "type": "narrative",
+                      "title": "Overview",
+                      "state": "hidden",
+                      "width": "full",
+                      "row_version": 2,
+                      "schema_version": 1,
+                      "source_line": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+                      "verified": {
+                        "n": 6,
+                        "m": 6
+                      },
+                      "failure": null,
+                      "plan": null,
+                      "content": {
+                        "blocks": [
+                          {
+                            "type": "paragraph",
+                            "children": [
+                              {
+                                "text": "Inflation, GDP deflator (annual % growth) in 2023 was "
+                              },
+                              {
+                                "claim": "clm_88a711ab5c54",
+                                "display": "4.40",
+                                "verified": true
+                              },
+                              {
+                                "text": " in Bhutan and "
+                              },
+                              {
+                                "claim": "clm_d4d377a76319",
+                                "display": "16.82",
+                                "verified": true
+                              },
+                              {
+                                "text": " in Sri Lanka."
+                              }
+                            ]
+                          },
+                          {
+                            "type": "paragraph",
+                            "children": [
+                              {
+                                "text": "GDP (annual % growth) in 2023 was "
+                              },
+                              {
+                                "claim": "clm_b348d4fd356f",
+                                "display": "4.63",
+                                "verified": true
+                              },
+                              {
+                                "text": " in Bhutan and "
+                              },
+                              {
+                                "claim": "clm_c7d4c5a37134",
+                                "display": "-2.03",
+                                "verified": true
+                              },
+                              {
+                                "text": " in Sri Lanka."
+                              }
+                            ]
+                          },
+                          {
+                            "type": "paragraph",
+                            "children": [
+                              {
+                                "text": "GNI (constant LCU) in 2023 was "
+                              },
+                              {
+                                "claim": "clm_7e1228d26300",
+                                "display": "169,661,355,033.20",
+                                "verified": true
+                              },
+                              {
+                                "text": " in Bhutan and "
+                              },
+                              {
+                                "claim": "clm_859ed894817f",
+                                "display": "11,225,431,977,426.44",
+                                "verified": true
+                              },
+                              {
+                                "text": " in Sri Lanka."
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      "insight": null,
+                      "proposal": null,
+                      "layout": {
+                        "height_px": 145
+                      },
+                      "section": {
+                        "id": "overview",
+                        "title": "Overview",
+                        "about": null,
+                        "covers": "Summarize the key analytical points about economic trends and data gaps for Sri Lanka and Bhutan without presenting specific numbers.",
+                        "from": [
+                          "wid_0633defae1f3",
+                          "wid_c101ddea8dc9",
+                          "wid_f020229b7923",
+                          "wid_21cc0047951c",
+                          "wid_6b5dcdbd124b"
+                        ]
+                      }
+                    }
+                  },
+                  "anatomy": {
+                    "version_id": null,
+                    "context_id": null,
+                    "query_ids": [],
+                    "authorship": "user-authored",
+                    "created_by": null,
+                    "created_at": null,
+                    "verified_by": null,
+                    "last_refreshed_at": null,
+                    "data_version": null,
+                    "classification": null,
+                    "route": null,
+                    "quality_score": null,
+                    "tags": {
+                      "topics": [],
+                      "economies": [],
+                      "indicators": []
+                    },
+                    "analytics": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "sec_0633defae1f3",
+              "entity_type": "section",
+              "index": 3,
+              "title": "Section 3",
+              "widgets": [
+                {
+                  "id": "wid_0633defae1f3",
+                  "entity_type": "widget",
+                  "widget_id": "combined",
+                  "widget_instance_id": "combined-01",
+                  "type": "live-combined",
+                  "visual": "live-combined",
+                  "template": null,
+                  "legend": null,
+                  "title": "GDP growth",
+                  "description": "",
+                  "citation": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+                  "size": "third",
+                  "frame": {
+                    "x": 0,
+                    "y": 305,
+                    "width": 304,
+                    "height": 279
+                  },
+                  "hidden": true,
+                  "proposed": false,
+                  "content": {
+                    "type": "live-combined",
+                    "api": {
+                      "id": "wid_0633defae1f3",
+                      "type": "combined",
+                      "title": "GDP growth",
+                      "state": "hidden",
+                      "width": "third",
+                      "row_version": 2,
+                      "schema_version": 1,
+                      "source_line": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+                      "verified": {
+                        "n": 22,
+                        "m": 22
+                      },
+                      "failure": null,
+                      "plan": {
+                        "indicator": {
+                          "source": "data360",
+                          "database": "WB_WDI",
+                          "id": "WB_WDI_NY_GDP_MKTP_KD_ZG",
+                          "name": "GDP (annual % growth)"
+                        },
+                        "economies": [
+                          "LKA",
+                          "BTN"
+                        ],
+                        "period": {
+                          "from": 2019,
+                          "to": 2023
+                        },
+                        "elements": [
+                          {
+                            "type": "chart",
+                            "chart_type": "line",
+                            "figures": null,
+                            "topic": null,
+                            "beside": null,
+                            "indicator": null,
+                            "id": "elm_386c00826bc9"
+                          },
+                          {
+                            "type": "kpi",
+                            "chart_type": null,
+                            "figures": "one",
+                            "topic": null,
+                            "beside": null,
+                            "indicator": null,
+                            "id": "elm_c6df4069e144"
+                          }
+                        ]
+                      },
+                      "content": {
+                        "elements": [
+                          {
+                            "type": "chart",
+                            "content": {
+                              "chart_type": "line",
+                              "allowed_chart_types": [
+                                "line",
+                                "bar",
+                                "area",
+                                "pie",
+                                "scatter"
+                              ],
+                              "x": {
+                                "title": "Year"
+                              },
+                              "y": {
+                                "title": "GDP (annual % growth)",
+                                "unit": "%"
+                              },
+                              "series": [
+                                {
+                                  "name": "Bhutan",
+                                  "economy": "BTN",
+                                  "points": [
+                                    {
+                                      "x": "2019",
+                                      "y": 5.755149,
+                                      "claim": "clm_a07157277177",
+                                      "display": "5.76",
+                                      "verified": true
+                                    },
+                                    {
+                                      "x": "2020",
+                                      "y": -10.218397,
+                                      "claim": "clm_79c51ac741ac",
+                                      "display": "-10.22",
+                                      "verified": true
+                                    },
+                                    {
+                                      "x": "2021",
+                                      "y": 4.421367,
+                                      "claim": "clm_0b173681023e",
+                                      "display": "4.42",
+                                      "verified": true
+                                    },
+                                    {
+                                      "x": "2022",
+                                      "y": 5.213868,
+                                      "claim": "clm_8d95401c0f4f",
+                                      "display": "5.21",
+                                      "verified": true
+                                    },
+                                    {
+                                      "x": "2023",
+                                      "y": 4.632157,
+                                      "claim": "clm_b348d4fd356f",
+                                      "display": "4.63",
+                                      "verified": true
+                                    }
+                                  ],
+                                  "id": "ser_6dd668e685d4"
+                                },
+                                {
+                                  "name": "Sri Lanka",
+                                  "economy": "LKA",
+                                  "points": [
+                                    {
+                                      "x": "2019",
+                                      "y": -0.220484,
+                                      "claim": "clm_d47cf38b6049",
+                                      "display": "-0.22",
+                                      "verified": true
+                                    },
+                                    {
+                                      "x": "2020",
+                                      "y": -4.624515,
+                                      "claim": "clm_958da8a38f54",
+                                      "display": "-4.62",
+                                      "verified": true
+                                    },
+                                    {
+                                      "x": "2021",
+                                      "y": 4.207476,
+                                      "claim": "clm_b3febf28dde4",
+                                      "display": "4.21",
+                                      "verified": true
+                                    },
+                                    {
+                                      "x": "2022",
+                                      "y": -7.349193,
+                                      "claim": "clm_7131694e13f0",
+                                      "display": "-7.35",
+                                      "verified": true
+                                    },
+                                    {
+                                      "x": "2023",
+                                      "y": -2.02893,
+                                      "claim": "clm_c7d4c5a37134",
+                                      "display": "-2.03",
+                                      "verified": true
+                                    }
+                                  ],
+                                  "id": "ser_d12acddee6cb"
+                                }
+                              ],
+                              "description": "Line chart of GDP growth in Bhutan, Sri Lanka from 2019 to 2023."
+                            },
+                            "id": "elm_386c00826bc9"
+                          },
+                          {
+                            "type": "kpi",
+                            "content": {
+                              "items": [
+                                {
+                                  "label": "Bhutan, 2023",
+                                  "value": {
+                                    "claim": "clm_b348d4fd356f",
+                                    "display": "4.63",
+                                    "verified": true
+                                  },
+                                  "unit": "%",
+                                  "period": "2023"
+                                },
+                                {
+                                  "label": "Sri Lanka, 2023",
+                                  "value": {
+                                    "claim": "clm_c7d4c5a37134",
+                                    "display": "-2.03",
+                                    "verified": true
+                                  },
+                                  "unit": "%",
+                                  "period": "2023"
+                                }
+                              ],
+                              "figures": "one"
+                            },
+                            "id": "elm_c6df4069e144"
+                          }
+                        ]
+                      },
+                      "insight": {
+                        "children": [
+                          {
+                            "text": "Bhutan recovered strongly after a 2020 contraction, while Sri Lanka’s growth remained volatile through 2023. Bhutan’s GDP growth was "
+                          },
+                          {
+                            "claim": "clm_a07157277177",
+                            "display": "5.76",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2019, fell to "
+                          },
+                          {
+                            "claim": "clm_79c51ac741ac",
+                            "display": "-10.22",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2020, rose to "
+                          },
+                          {
+                            "claim": "clm_0b173681023e",
+                            "display": "4.42",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2021, and stayed above "
+                          },
+                          {
+                            "claim": "clm_8d95401c0f4f",
+                            "display": "5.21",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2022 and "
+                          },
+                          {
+                            "claim": "clm_b348d4fd356f",
+                            "display": "4.63",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2023. Sri Lanka’s GDP growth was "
+                          },
+                          {
+                            "claim": "clm_d47cf38b6049",
+                            "display": "-0.22",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2019, declined to "
+                          },
+                          {
+                            "claim": "clm_958da8a38f54",
+                            "display": "-4.62",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2020, improved to "
+                          },
+                          {
+                            "claim": "clm_b3febf28dde4",
+                            "display": "4.21",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2021, dropped to "
+                          },
+                          {
+                            "claim": "clm_7131694e13f0",
+                            "display": "-7.35",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2022 and to "
+                          },
+                          {
+                            "claim": "clm_c7d4c5a37134",
+                            "display": "-2.03",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2023."
+                          }
+                        ],
+                        "origin": "model"
+                      },
+                      "proposal": null,
+                      "layout": {
+                        "height_px": 279
+                      }
+                    }
+                  },
+                  "anatomy": {
+                    "version_id": null,
+                    "context_id": null,
+                    "query_ids": [],
+                    "authorship": "generated",
+                    "created_by": null,
+                    "created_at": null,
+                    "verified_by": null,
+                    "last_refreshed_at": null,
+                    "data_version": null,
+                    "classification": null,
+                    "route": null,
+                    "quality_score": null,
+                    "tags": {
+                      "topics": [],
+                      "economies": [
+                        "LKA",
+                        "BTN"
+                      ],
+                      "indicators": [
+                        "GDP (annual % growth)"
+                      ]
+                    },
+                    "analytics": null
+                  }
+                },
+                {
+                  "id": "wid_21cc0047951c",
+                  "entity_type": "widget",
+                  "widget_id": "combined",
+                  "widget_instance_id": "combined-02",
+                  "type": "live-combined",
+                  "visual": "live-combined",
+                  "template": null,
+                  "legend": null,
+                  "title": "GDP growth and inflation",
+                  "description": "",
+                  "citation": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+                  "size": "half",
+                  "frame": {
+                    "x": 328,
+                    "y": 305,
+                    "width": 468,
+                    "height": 770
+                  },
+                  "hidden": true,
+                  "proposed": false,
+                  "content": {
+                    "type": "live-combined",
+                    "api": {
+                      "id": "wid_21cc0047951c",
+                      "type": "combined",
+                      "title": "GDP growth and inflation",
+                      "state": "hidden",
+                      "width": "half",
+                      "row_version": 2,
+                      "schema_version": 1,
+                      "source_line": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+                      "verified": {
+                        "n": 14,
+                        "m": 14
+                      },
+                      "failure": null,
+                      "plan": {
+                        "indicator": {
+                          "source": "data360",
+                          "database": "WB_WDI",
+                          "id": "WB_WDI_NY_GDP_MKTP_KD_ZG",
+                          "name": "GDP (annual % growth)"
+                        },
+                        "economies": [
+                          "LKA",
+                          "BTN"
+                        ],
+                        "period": {
+                          "from": 2019,
+                          "to": 2023
+                        },
+                        "elements": [
+                          {
+                            "type": "map",
+                            "chart_type": null,
+                            "figures": null,
+                            "topic": null,
+                            "beside": null,
+                            "indicator": null,
+                            "id": "elm_f89d08709da4"
+                          },
+                          {
+                            "type": "map",
+                            "chart_type": null,
+                            "figures": null,
+                            "topic": null,
+                            "beside": null,
+                            "indicator": {
+                              "source": "data360",
+                              "database": "WB_WDI",
+                              "id": "WB_WDI_NY_GDP_DEFL_KD_ZG",
+                              "name": "Inflation, GDP deflator (annual % growth)"
+                            },
+                            "id": "elm_9f00204bdd33"
+                          }
+                        ]
+                      },
+                      "content": {
+                        "elements": [
+                          {
+                            "type": "map",
+                            "content": {
+                              "indicator": {
+                                "id": "WB_WDI_NY_GDP_MKTP_KD_ZG",
+                                "database_id": "WB_WDI",
+                                "name": "GDP (annual % growth)"
+                              },
+                              "unit": "%",
+                              "year": 2023,
+                              "values": [
+                                {
+                                  "economy": "BTN",
+                                  "name": "Bhutan",
+                                  "value": 4.632157,
+                                  "claim_id": "clm_b348d4fd356f",
+                                  "claim": "clm_b348d4fd356f",
+                                  "display": "4.63",
+                                  "verified": true
+                                },
+                                {
+                                  "economy": "LKA",
+                                  "name": "Sri Lanka",
+                                  "value": -2.02893,
+                                  "claim_id": "clm_c7d4c5a37134",
+                                  "claim": "clm_c7d4c5a37134",
+                                  "display": "-2.03",
+                                  "verified": true
+                                }
+                              ]
+                            },
+                            "id": "elm_f89d08709da4"
+                          },
+                          {
+                            "type": "map",
+                            "content": {
+                              "indicator": {
+                                "id": "WB_WDI_NY_GDP_DEFL_KD_ZG",
+                                "database_id": "WB_WDI",
+                                "name": "Inflation, GDP deflator (annual % growth)"
+                              },
+                              "unit": "%",
+                              "year": 2023,
+                              "values": [
+                                {
+                                  "economy": "BTN",
+                                  "name": "Bhutan",
+                                  "value": 4.403594,
+                                  "claim_id": "clm_88a711ab5c54",
+                                  "claim": "clm_88a711ab5c54",
+                                  "display": "4.40",
+                                  "verified": true
+                                },
+                                {
+                                  "economy": "LKA",
+                                  "name": "Sri Lanka",
+                                  "value": 16.815074,
+                                  "claim_id": "clm_d4d377a76319",
+                                  "claim": "clm_d4d377a76319",
+                                  "display": "16.82",
+                                  "verified": true
+                                }
+                              ]
+                            },
+                            "id": "elm_9f00204bdd33"
+                          }
+                        ]
+                      },
+                      "insight": {
+                        "children": [
+                          {
+                            "text": "Bhutan posted positive growth each year, while Sri Lanka experienced volatility with a sharp contraction in 2020 and mixed performance thereafter. Bhutan's economy expanded by "
+                          },
+                          {
+                            "claim": "clm_a07157277177",
+                            "display": "5.76",
+                            "verified": true
+                          },
+                          {
+                            "text": " percent in 2019. The economy contracted by "
+                          },
+                          {
+                            "claim": "clm_79c51ac741ac",
+                            "display": "-10.22",
+                            "verified": true
+                          },
+                          {
+                            "text": " percent in 2020. Growth resumed at "
+                          },
+                          {
+                            "claim": "clm_0b173681023e",
+                            "display": "4.42",
+                            "verified": true
+                          },
+                          {
+                            "text": " percent in 2021, accelerated to "
+                          },
+                          {
+                            "claim": "clm_8d95401c0f4f",
+                            "display": "5.21",
+                            "verified": true
+                          },
+                          {
+                            "text": " percent in 2022, and moderated to "
+                          },
+                          {
+                            "claim": "clm_b348d4fd356f",
+                            "display": "4.63",
+                            "verified": true
+                          },
+                          {
+                            "text": " percent in 2023. Sri Lanka's economy contracted by "
+                          },
+                          {
+                            "claim": "clm_d47cf38b6049",
+                            "display": "-0.22",
+                            "verified": true
+                          },
+                          {
+                            "text": " percent in 2019 and deepened to "
+                          },
+                          {
+                            "claim": "clm_958da8a38f54",
+                            "display": "-4.62",
+                            "verified": true
+                          },
+                          {
+                            "text": " percent in 2020. Growth returned at "
+                          },
+                          {
+                            "claim": "clm_b3febf28dde4",
+                            "display": "4.21",
+                            "verified": true
+                          },
+                          {
+                            "text": " percent in 2021, turned negative again at "
+                          },
+                          {
+                            "claim": "clm_7131694e13f0",
+                            "display": "-7.35",
+                            "verified": true
+                          },
+                          {
+                            "text": " percent in 2022, and remained negative at "
+                          },
+                          {
+                            "claim": "clm_c7d4c5a37134",
+                            "display": "-2.03",
+                            "verified": true
+                          },
+                          {
+                            "text": " percent in 2023. Inflation data are not included in the available dataset."
+                          }
+                        ],
+                        "origin": "model"
+                      },
+                      "proposal": null,
+                      "layout": {
+                        "height_px": 770
+                      }
+                    }
+                  },
+                  "anatomy": {
+                    "version_id": null,
+                    "context_id": null,
+                    "query_ids": [],
+                    "authorship": "generated",
+                    "created_by": null,
+                    "created_at": null,
+                    "verified_by": null,
+                    "last_refreshed_at": null,
+                    "data_version": null,
+                    "classification": null,
+                    "route": null,
+                    "quality_score": null,
+                    "tags": {
+                      "topics": [],
+                      "economies": [
+                        "LKA",
+                        "BTN"
+                      ],
+                      "indicators": [
+                        "GDP (annual % growth)"
+                      ]
+                    },
+                    "analytics": null
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pag_c101ddea8dc9",
+          "entity_type": "page",
+          "index": 2,
+          "path": "/gdp-growth",
+          "title": "Page 2",
+          "sections": [
+            {
+              "id": "sec_c101ddea8dc9",
+              "entity_type": "section",
+              "index": 1,
+              "title": "Section 1",
+              "widgets": [
+                {
+                  "id": "wid_c101ddea8dc9",
+                  "entity_type": "widget",
+                  "widget_id": "chart",
+                  "widget_instance_id": "chart-01",
+                  "type": "chart",
+                  "visual": "bar",
+                  "template": null,
+                  "legend": [
+                    "Bhutan",
+                    "Sri Lanka"
+                  ],
+                  "title": "GDP growth",
+                  "description": "",
+                  "citation": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+                  "size": "third",
+                  "frame": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 304,
+                    "height": 279
+                  },
+                  "hidden": true,
+                  "proposed": false,
+                  "content": {
+                    "type": "chart",
+                    "api": {
+                      "id": "wid_c101ddea8dc9",
+                      "type": "chart",
+                      "title": "GDP growth",
+                      "state": "hidden",
+                      "width": "third",
+                      "row_version": 3,
+                      "schema_version": 1,
+                      "source_line": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+                      "verified": {
+                        "n": 20,
+                        "m": 20
+                      },
+                      "failure": null,
+                      "plan": {
+                        "indicator": {
+                          "source": "data360",
+                          "database": "WB_WDI",
+                          "id": "WB_WDI_NY_GDP_MKTP_KD_ZG",
+                          "name": "GDP (annual % growth)"
+                        },
+                        "economies": [
+                          "LKA",
+                          "BTN"
+                        ],
+                        "period": {
+                          "from": 2019,
+                          "to": 2023
+                        },
+                        "elements": [
+                          {
+                            "type": "chart",
+                            "chart_type": "line",
+                            "figures": null,
+                            "topic": null,
+                            "beside": null,
+                            "indicator": null,
+                            "id": "elm_9aa6c2caaf60"
+                          }
+                        ]
+                      },
+                      "content": {
+                        "chart_type": "bar",
+                        "allowed_chart_types": [
+                          "line",
+                          "bar",
+                          "area",
+                          "pie",
+                          "scatter"
+                        ],
+                        "x": {
+                          "title": "Year"
+                        },
+                        "y": {
+                          "title": "GDP (annual % growth)",
+                          "unit": "%"
+                        },
+                        "series": [
+                          {
+                            "name": "Bhutan",
+                            "economy": "BTN",
+                            "points": [
+                              {
+                                "x": "2019",
+                                "y": 5.755149,
+                                "claim": "clm_a07157277177",
+                                "display": "5.76",
+                                "verified": true
+                              },
+                              {
+                                "x": "2020",
+                                "y": -10.218397,
+                                "claim": "clm_79c51ac741ac",
+                                "display": "-10.22",
+                                "verified": true
+                              },
+                              {
+                                "x": "2021",
+                                "y": 4.421367,
+                                "claim": "clm_0b173681023e",
+                                "display": "4.42",
+                                "verified": true
+                              },
+                              {
+                                "x": "2022",
+                                "y": 5.213868,
+                                "claim": "clm_8d95401c0f4f",
+                                "display": "5.21",
+                                "verified": true
+                              },
+                              {
+                                "x": "2023",
+                                "y": 4.632157,
+                                "claim": "clm_b348d4fd356f",
+                                "display": "4.63",
+                                "verified": true
+                              }
+                            ],
+                            "id": "ser_43ca47211503"
+                          },
+                          {
+                            "name": "Sri Lanka",
+                            "economy": "LKA",
+                            "points": [
+                              {
+                                "x": "2019",
+                                "y": -0.220484,
+                                "claim": "clm_d47cf38b6049",
+                                "display": "-0.22",
+                                "verified": true
+                              },
+                              {
+                                "x": "2020",
+                                "y": -4.624515,
+                                "claim": "clm_958da8a38f54",
+                                "display": "-4.62",
+                                "verified": true
+                              },
+                              {
+                                "x": "2021",
+                                "y": 4.207476,
+                                "claim": "clm_b3febf28dde4",
+                                "display": "4.21",
+                                "verified": true
+                              },
+                              {
+                                "x": "2022",
+                                "y": -7.349193,
+                                "claim": "clm_7131694e13f0",
+                                "display": "-7.35",
+                                "verified": true
+                              },
+                              {
+                                "x": "2023",
+                                "y": -2.02893,
+                                "claim": "clm_c7d4c5a37134",
+                                "display": "-2.03",
+                                "verified": true
+                              }
+                            ],
+                            "id": "ser_6ee1d12f1d81"
+                          }
+                        ],
+                        "description": "Line chart of GDP growth in Bhutan, Sri Lanka from 2019 to 2023."
+                      },
+                      "insight": {
+                        "children": [
+                          {
+                            "text": "GDP growth (annual percent) in Bhutan was "
+                          },
+                          {
+                            "claim": "clm_a07157277177",
+                            "display": "5.76",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2019, "
+                          },
+                          {
+                            "claim": "clm_79c51ac741ac",
+                            "display": "-10.22",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2020, "
+                          },
+                          {
+                            "claim": "clm_0b173681023e",
+                            "display": "4.42",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2021, "
+                          },
+                          {
+                            "claim": "clm_8d95401c0f4f",
+                            "display": "5.21",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2022 and "
+                          },
+                          {
+                            "claim": "clm_b348d4fd356f",
+                            "display": "4.63",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2023. Bhutan’s growth remained positive in all years except 2020, indicating resilience. GDP growth (annual percent) in Sri Lanka was "
+                          },
+                          {
+                            "claim": "clm_d47cf38b6049",
+                            "display": "-0.22",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2019, "
+                          },
+                          {
+                            "claim": "clm_958da8a38f54",
+                            "display": "-4.62",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2020, "
+                          },
+                          {
+                            "claim": "clm_b3febf28dde4",
+                            "display": "4.21",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2021, "
+                          },
+                          {
+                            "claim": "clm_7131694e13f0",
+                            "display": "-7.35",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2022 and "
+                          },
+                          {
+                            "claim": "clm_c7d4c5a37134",
+                            "display": "-2.03",
+                            "verified": true
+                          },
+                          {
+                            "text": " in 2023. Sri Lanka experienced negative growth in four of the five years, reflecting continued challenges. Bhutan maintained positive growth while Sri Lanka experienced repeated contractions, highlighting divergent economic trajectories."
+                          }
+                        ],
+                        "origin": "model"
+                      },
+                      "proposal": null,
+                      "layout": {
+                        "height_px": 279
+                      }
+                    }
+                  },
+                  "anatomy": {
+                    "version_id": null,
+                    "context_id": null,
+                    "query_ids": [],
+                    "authorship": "generated",
+                    "created_by": null,
+                    "created_at": null,
+                    "verified_by": null,
+                    "last_refreshed_at": null,
+                    "data_version": null,
+                    "classification": null,
+                    "route": null,
+                    "quality_score": null,
+                    "tags": {
+                      "topics": [],
+                      "economies": [
+                        "LKA",
+                        "BTN"
+                      ],
+                      "indicators": [
+                        "GDP (annual % growth)"
+                      ]
+                    },
+                    "analytics": null
+                  }
+                },
+                {
+                  "id": "wid_f020229b7923",
+                  "entity_type": "widget",
+                  "widget_id": "chart",
+                  "widget_instance_id": "chart-02",
+                  "type": "chart",
+                  "visual": "line",
+                  "template": null,
+                  "legend": [
+                    "Bhutan",
+                    "Sri Lanka"
+                  ],
+                  "title": "Inflation",
+                  "description": "",
+                  "citation": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+                  "size": "third",
+                  "frame": {
+                    "x": 328,
+                    "y": 0,
+                    "width": 304,
+                    "height": 260
+                  },
+                  "hidden": true,
+                  "proposed": false,
+                  "content": {
+                    "type": "chart",
+                    "api": {
+                      "id": "wid_f020229b7923",
+                      "type": "chart",
+                      "title": "Inflation",
+                      "state": "hidden",
+                      "width": "third",
+                      "row_version": 2,
+                      "schema_version": 1,
+                      "source_line": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+                      "verified": {
+                        "n": 10,
+                        "m": 10
+                      },
+                      "failure": null,
+                      "plan": {
+                        "indicator": {
+                          "source": "data360",
+                          "database": "WB_WDI",
+                          "id": "WB_WDI_NY_GDP_DEFL_KD_ZG",
+                          "name": "Inflation, GDP deflator (annual % growth)"
+                        },
+                        "economies": [
+                          "LKA",
+                          "BTN"
+                        ],
+                        "period": {
+                          "from": 2019,
+                          "to": 2023
+                        },
+                        "elements": [
+                          {
+                            "type": "chart",
+                            "chart_type": "line",
+                            "figures": null,
+                            "topic": null,
+                            "beside": null,
+                            "indicator": null,
+                            "id": "elm_6fdea570fea7"
+                          }
+                        ]
+                      },
+                      "content": {
+                        "chart_type": "line",
+                        "allowed_chart_types": [
+                          "line",
+                          "bar",
+                          "area",
+                          "pie",
+                          "scatter"
+                        ],
+                        "x": {
+                          "title": "Year"
+                        },
+                        "y": {
+                          "title": "Inflation, GDP deflator (annual % growth)",
+                          "unit": "%"
+                        },
+                        "series": [
+                          {
+                            "name": "Bhutan",
+                            "economy": "BTN",
+                            "points": [
+                              {
+                                "x": "2019",
+                                "y": 3.108008,
+                                "claim": "clm_744b3e6232f1",
+                                "display": "3.11",
+                                "verified": true
+                              },
+                              {
+                                "x": "2020",
+                                "y": 5.287374,
+                                "claim": "clm_f68efd215777",
+                                "display": "5.29",
+                                "verified": true
+                              },
+                              {
+                                "x": "2021",
+                                "y": 7.628013,
+                                "claim": "clm_7a4eb81feda8",
+                                "display": "7.63",
+                                "verified": true
+                              },
+                              {
+                                "x": "2022",
+                                "y": 5.794855,
+                                "claim": "clm_ac42d4ef6724",
+                                "display": "5.79",
+                                "verified": true
+                              },
+                              {
+                                "x": "2023",
+                                "y": 4.403594,
+                                "claim": "clm_88a711ab5c54",
+                                "display": "4.40",
+                                "verified": true
+                              }
+                            ],
+                            "id": "ser_2b4a1d37a700"
+                          },
+                          {
+                            "name": "Sri Lanka",
+                            "economy": "LKA",
+                            "points": [
+                              {
+                                "x": "2019",
+                                "y": 3.870528,
+                                "claim": "clm_a0aa5ac8ffef",
+                                "display": "3.87",
+                                "verified": true
+                              },
+                              {
+                                "x": "2020",
+                                "y": 3.104305,
+                                "claim": "clm_bd619f5649ba",
+                                "display": "3.10",
+                                "verified": true
+                              },
+                              {
+                                "x": "2021",
+                                "y": 8.021092,
+                                "claim": "clm_e1dfa6a68845",
+                                "display": "8.02",
+                                "verified": true
+                              },
+                              {
+                                "x": "2022",
+                                "y": 47.463885,
+                                "claim": "clm_4c778ac798b0",
+                                "display": "47.46",
+                                "verified": true
+                              },
+                              {
+                                "x": "2023",
+                                "y": 16.815074,
+                                "claim": "clm_d4d377a76319",
+                                "display": "16.82",
+                                "verified": true
+                              }
+                            ],
+                            "id": "ser_351be8e1e9f7"
+                          }
+                        ],
+                        "description": "Line chart of Inflation, GDP deflator growth in Bhutan, Sri Lanka from 2019 to 2023."
+                      },
+                      "insight": null,
+                      "proposal": null,
+                      "layout": {
+                        "height_px": 260
+                      }
+                    }
+                  },
+                  "anatomy": {
+                    "version_id": null,
+                    "context_id": null,
+                    "query_ids": [],
+                    "authorship": "generated",
+                    "created_by": null,
+                    "created_at": null,
+                    "verified_by": null,
+                    "last_refreshed_at": null,
+                    "data_version": null,
+                    "classification": null,
+                    "route": null,
+                    "quality_score": null,
+                    "tags": {
+                      "topics": [],
+                      "economies": [
+                        "LKA",
+                        "BTN"
+                      ],
+                      "indicators": [
+                        "Inflation, GDP deflator (annual % growth)"
+                      ]
+                    },
+                    "analytics": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "sec_6b5dcdbd124b",
+              "entity_type": "section",
+              "index": 2,
+              "title": "Section 2",
+              "widgets": [
+                {
+                  "id": "wid_6b5dcdbd124b",
+                  "entity_type": "widget",
+                  "widget_id": "map",
+                  "widget_instance_id": "map-01",
+                  "type": "live-map",
+                  "visual": "live-map",
+                  "template": null,
+                  "legend": null,
+                  "title": "GNI",
+                  "description": "",
+                  "citation": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+                  "size": "half",
+                  "frame": {
+                    "x": 0,
+                    "y": 303,
+                    "width": 468,
+                    "height": 320
+                  },
+                  "hidden": true,
+                  "proposed": false,
+                  "content": {
+                    "type": "live-map",
+                    "api": {
+                      "id": "wid_6b5dcdbd124b",
+                      "type": "map",
+                      "title": "GNI",
+                      "state": "hidden",
+                      "width": "half",
+                      "row_version": 2,
+                      "schema_version": 1,
+                      "source_line": "Source: World Development Indicators (WDI), World Bank. Retrieved December 24, 2026.",
+                      "verified": {
+                        "n": 2,
+                        "m": 2
+                      },
+                      "failure": null,
+                      "plan": {
+                        "indicator": {
+                          "source": "data360",
+                          "database": "WB_WDI",
+                          "id": "WB_WDI_NY_GNP_MKTP_KN",
+                          "name": "GNI (constant LCU)"
+                        },
+                        "economies": [
+                          "LKA",
+                          "BTN"
+                        ],
+                        "period": {
+                          "from": 2019,
+                          "to": 2023
+                        },
+                        "elements": [
+                          {
+                            "type": "map",
+                            "chart_type": null,
+                            "figures": null,
+                            "topic": null,
+                            "beside": null,
+                            "indicator": null,
+                            "id": "elm_30e38c7a2a6e"
+                          }
+                        ]
+                      },
+                      "content": {
+                        "indicator": {
+                          "id": "WB_WDI_NY_GNP_MKTP_KN",
+                          "database_id": "WB_WDI",
+                          "name": "GNI (constant LCU)"
+                        },
+                        "unit": "constant LCU",
+                        "year": 2023,
+                        "values": [
+                          {
+                            "economy": "BTN",
+                            "name": "Bhutan",
+                            "value": 169661355033.19995,
+                            "claim_id": "clm_7e1228d26300",
+                            "claim": "clm_7e1228d26300",
+                            "display": "169,661,355,033.20",
+                            "verified": true
+                          },
+                          {
+                            "economy": "LKA",
+                            "name": "Sri Lanka",
+                            "value": 11225431977426.443,
+                            "claim_id": "clm_859ed894817f",
+                            "claim": "clm_859ed894817f",
+                            "display": "11,225,431,977,426.44",
+                            "verified": true
+                          }
+                        ]
+                      },
+                      "insight": null,
+                      "proposal": null,
+                      "layout": {
+                        "height_px": 320
+                      }
+                    }
+                  },
+                  "anatomy": {
+                    "version_id": null,
+                    "context_id": null,
+                    "query_ids": [],
+                    "authorship": "generated",
+                    "created_by": null,
+                    "created_at": null,
+                    "verified_by": null,
+                    "last_refreshed_at": null,
+                    "data_version": null,
+                    "classification": null,
+                    "route": null,
+                    "quality_score": null,
+                    "tags": {
+                      "topics": [],
+                      "economies": [
+                        "LKA",
+                        "BTN"
+                      ],
+                      "indicators": [
+                        "GNI (constant LCU)"
+                      ]
+                    },
+                    "analytics": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "sec_6299c6af4c92",
+              "entity_type": "section",
+              "index": 3,
+              "title": "Section 3",
+              "widgets": [
+                {
+                  "id": "wid_6299c6af4c92",
+                  "entity_type": "widget",
+                  "widget_id": "narrative",
+                  "widget_instance_id": "narrative-03",
+                  "type": "narrative",
+                  "visual": "text",
+                  "template": null,
+                  "legend": null,
+                  "title": "Conclusion",
+                  "description": "",
+                  "citation": "",
+                  "size": "full",
+                  "frame": {
+                    "x": 0,
+                    "y": 647,
+                    "width": 960,
+                    "height": 100
+                  },
+                  "hidden": true,
+                  "proposed": false,
+                  "content": {
+                    "type": "narrative",
+                    "api": {
+                      "id": "wid_6299c6af4c92",
+                      "type": "narrative",
+                      "title": "Conclusion",
+                      "state": "hidden",
+                      "width": "full",
+                      "row_version": 2,
+                      "schema_version": 1,
+                      "source_line": null,
+                      "verified": {
+                        "n": 0,
+                        "m": 0
+                      },
+                      "failure": null,
+                      "plan": null,
+                      "content": {
+                        "blocks": [
+                          {
+                            "type": "paragraph",
+                            "children": [
+                              {
+                                "text": "Between the first and the last value of the period, Inflation, GDP deflator (annual % growth) rose in Bhutan and Sri Lanka. Between the first and the last value of the period, GDP (annual % growth) fell in Bhutan and Sri Lanka. Between the first and the last value of the period, GNI (constant LCU) rose in Bhutan and fell in Sri Lanka. The data show how the values moved. They do not show why."
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      "insight": null,
+                      "proposal": null,
+                      "layout": {
+                        "height_px": 100
+                      },
+                      "section": {
+                        "id": "conclusion",
+                        "title": "Conclusion",
+                        "about": null,
+                        "covers": "Interpret how the observed trends collectively inform development considerations and highlight remaining uncertainties for future analysis.",
+                        "from": [
+                          "wid_0633defae1f3",
+                          "wid_c101ddea8dc9",
+                          "wid_f020229b7923",
+                          "wid_21cc0047951c",
+                          "wid_6b5dcdbd124b"
+                        ]
+                      }
+                    }
+                  },
+                  "anatomy": {
+                    "version_id": null,
+                    "context_id": null,
+                    "query_ids": [],
+                    "authorship": "user-authored",
+                    "created_by": null,
+                    "created_at": null,
+                    "verified_by": null,
+                    "last_refreshed_at": null,
+                    "data_version": null,
+                    "classification": null,
+                    "route": null,
+                    "quality_score": null,
+                    "tags": {
+                      "topics": [],
+                      "economies": [],
+                      "indicators": []
+                    },
+                    "analytics": null
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
